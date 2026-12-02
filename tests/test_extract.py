@@ -70,7 +70,15 @@ class Extract(unittest.TestCase):
         self.assertTrue(all(l.startswith('https://news.example.edu/news/') for l in links))
         self.assertEqual(len(self.extract(MIXED, 'a-site-with-no-rules')), 4)
 
+    def test_kleinman_feature_and_regular_cards_are_both_kept(self):
+        cards = ''.join('<div class="card"><h3><a href="/research/publications/story-%s">Energy research publication number %s</a></h3><span class="card-dateline-text--date">November 17, 2026</span></div>' % (i,i) for i in range(3))
+        feature = '<div class="publication-feature__content-inner"><h3><a href="/research/publications/featured-story">Featured energy research publication</a></h3><span class="publication-feature__date">November 18, 2026</span></div>'
+        got = self.extract(feature + cards, 'kleinman-center-for-energy-policy')
+        self.assertEqual(len(got), 4)
+        self.assertIn('featured-story', got[0]['link'])
+
 
 if __name__ == '__main__':
     unittest.main()
+
 

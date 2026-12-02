@@ -331,7 +331,12 @@ SITE_RULES = {
     "knowledge-at-wharton": {"containers": ["article", "[class*=card]", "[class*=Card]", ".post"],
                              "date": ["time", ".date", "[class*=date]"], "url_must_contain": "/article/",
                              "scrolls": 8, "min_items": 12, "wait_for": "a[href*='/article/']"},
-    "kleinman-center-for-energy-policy": {"containers": [".card", "article"], "date": ["time", ".date", "p"]},
+    "kleinman-center-for-energy-policy": {
+        "containers": [".card, .publication-feature__content-inner", "article"],
+        "date": ["time", ".card-dateline-text--date", ".publication-feature__date", ".date"],
+        "page_first": True, "listing_scope": True},
+    "penn-research": {"containers": ["article.type-news"], "date": ["time"],
+                      "page_first": True, "same_host": True, "url_must_contain": "/news/"},
     "pennovation-center": {"containers": [".views-row", "article"], "date": ["time"]},   # headline is plain <h2> + "Read More"
     # Sitecore/React: hashed CSS-module classes, date nested in .date-without-time
     "medicine":    {"containers": ["[class*=CardNews_container]", ".news-item", "article"],
@@ -673,6 +678,18 @@ async def scrape_site(browser, site, timeout, dump_dir=None, ua=None):
         return [], "; ".join(problems) or "No articles found after browser scrape", ""
     return merged, "; ".join(problems) or None, "+".join(dict.fromkeys(methods))
 
+def scope_listing_articles(articles, site):
+    """Keep section-specific sources scoped even when a site-wide feed is used."""
+    if not SITE_RULES.get(site.get("id"), {}).get("listing_scope"):
+        return articles
+    listing = urlparse(site.get("newsUrl") or "")
+    prefix = listing.path.rstrip("/") + "/"
+    return [a for a in articles
+            if urlparse(a.get("link", "")).netloc == listing.netloc
+            and urlparse(a.get("link", "")).path.startswith(prefix)
+            and urlparse(a.get("link", "")).path.rstrip("/") != prefix.rstrip("/")]
+
+
 async def _scrape_page(browser, site, timeout, dump_dir=None, ua=None, dump_name=None):
     """One listing page (and its feeds) -> (articles, error, method)"""
     sid, news_url, feed_url = site.get("id", ""), site.get("newsUrl"), site.get("feedUrl")
@@ -687,7 +704,7 @@ async def _scrape_page(browser, site, timeout, dump_dir=None, ua=None, dump_name
         # feed is used as is; one that has gone quiet is checked against the page.
         early, early_method = [], ""
         if feed_url and not rules.get("page_first"):
-            early = await try_feed(page, feed_url, 12, ua)
+            early = scope_listing_articles(await try_feed(page, feed_url, 12, ua), site)
             if early and is_current(early):
                 return early[:cap], None, f"feed:{feed_url}"
             early_method = f"feed:{feed_url}" if early else ""
@@ -724,7 +741,7 @@ async def _scrape_page(browser, site, timeout, dump_dir=None, ua=None, dump_name
             u = urlparse(news_url)
             candidates += [f"{u.scheme}://{u.netloc}{path}" for path in COMMON_FEED_PATHS]
             for c in dict.fromkeys(c for c in candidates if c and c not in already):
-                arts = await try_feed(page, c, 8, ua)
+                arts = scope_listing_articles(await try_feed(page, c, 8, ua), site)
                 if arts:
                     return arts, f"feed:{c}"
             return [], ""
@@ -733,7 +750,7 @@ async def _scrape_page(browser, site, timeout, dump_dir=None, ua=None, dump_name
             if page_error:
                 return [], ""
             # 2. JSON-LD
-            ld = extract_jsonld_articles(raw_html, news_url)
+            ld = scope_listing_articles(extract_jsonld_articles(raw_html, news_url), site)
             if len(ld) >= 3:
                 return sorted(ld, key=lambda a: a["date"], reverse=True), "jsonld"
             # 3. rendered DOM: let AJAX views settle, scroll, retry
@@ -769,7 +786,7 @@ async def _scrape_page(browser, site, timeout, dump_dir=None, ua=None, dump_name
                     pass
             if rules.get("max_items"):
                 raw = raw[:cap]           # page order = newest first on undated sites
-            return finalize_raw(raw), "html"
+            return scope_listing_articles(finalize_raw(raw), site), "html"
 
         if rules.get("page_first"):
             for step in (from_page, from_feeds):
@@ -931,4 +948,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
