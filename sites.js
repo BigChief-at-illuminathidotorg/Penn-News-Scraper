@@ -232,11 +232,14 @@ window.PENN_MONITOR_DEFAULT_SITES = [
     "parentUnit": "Weitzman",
     "bucket": "Center",
     "subhead": "Energy policy research",
-    "newsUrl": "https://kleinmanenergy.upenn.edu/about/news/",
+    "newsUrl": "https://kleinmanenergy.upenn.edu/commentary/blog/",
     "magazineUrl": null,
     "notes": "",
     "posts": [],
-    "feedUrl": null
+    "feedUrl": null,
+    "extraUrls": [
+      "https://kleinmanenergy.upenn.edu/research/publications/"
+    ]
   },
   {
     "id": "the-water-center",
@@ -708,6 +711,18 @@ window.PENN_MONITOR_DEFAULT_SITES = [
     "notes": "Student news with published dates.",
     "posts": [],
     "feedUrl": null
+  },
+  {
+    "id": "penn-research",
+    "name": "Penn Research (OVPR)",
+    "parentUnit": "Penn",
+    "bucket": "Office",
+    "subhead": "Research news and updates",
+    "newsUrl": "https://research.upenn.edu/about/news-updates/",
+    "magazineUrl": null,
+    "feedUrl": null,
+    "notes": "",
+    "posts": []
   }
 ];
 
@@ -838,3 +853,4 @@ window.PENN_MONITOR_GROUPS = [
     ]
   }
 ];
+

@@ -4,6 +4,15 @@ from scraper import load_sites, news_only, clean_title, loadable, strip_tags, SI
 from prepare_sources import validate_sites
 from publish_snapshot import merge_snapshot
 class Sources(unittest.TestCase):
+ def test_kleinman_feed_is_scoped_to_each_requested_section(self):
+  from scraper import scope_listing_articles
+  root='https://kleinmanenergy.upenn.edu'
+  paths=['/about/news/old-story/', '/commentary/blog/new-story/', '/research/publications/new-paper/', '/commentary/blog/']
+  articles=[{'link':root+p} for p in paths]+[{'link':'https://other.edu/commentary/blog/story/'}]
+  for path in ('/commentary/blog/', '/research/publications/'):
+   got=scope_listing_articles(articles,{'id':'kleinman-center-for-energy-policy','newsUrl':root+path})
+   self.assertEqual(len(got),1)
+   self.assertTrue(got[0]['link'].startswith(root+path))
  # The list itself is edited from the monitor, so check its shape, not its contents.
  def test_source_list_is_valid(self):
   sites=validate_sites(load_sites())
@@ -66,3 +75,4 @@ class Sources(unittest.TestCase):
   self.assertEqual(merge_snapshot(new,old)['sites'][0]['posts'],[post])
  def test_empty_collection_rejected(self):
   with self.assertRaises(ValueError):merge_snapshot({'lastRefreshAt':'2026-11-03T12:00:00Z','sites':[{'id':'x','name':'X','posts':[]}]},{})
+
