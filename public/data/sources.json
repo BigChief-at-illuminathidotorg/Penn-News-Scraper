@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "44f9026c3b016f42ca979d03cf646543bd1579d434f1765a6f57b43880ed2b3b",
-  "publishedAt": "2026-12-02T12:44:19.499264+00:00",
+  "version": "0e27b4712465f618a4960a076f089a097c597d4578de4065ffbcbbb8d6320cbb",
+  "publishedAt": "2026-12-02T13:19:57.690560+00:00",
   "sites": [
     {
       "id": "annenberg",
@@ -246,8 +246,10 @@
       "parentUnit": "Weitzman",
       "bucket": "Center",
       "subhead": "Energy policy research",
-      "newsUrl": "https://kleinmanenergy.upenn.edu/about/news/",
-      "extraUrls": null,
+      "newsUrl": "https://kleinmanenergy.upenn.edu/commentary/blog/",
+      "extraUrls": [
+        "https://kleinmanenergy.upenn.edu/research/publications/"
+      ],
       "magazineUrl": null,
       "notes": "",
       "feedUrl": null
@@ -759,6 +761,19 @@
       "extraUrls": null,
       "magazineUrl": null,
       "notes": "Student news with published dates.",
+      "feedUrl": null
+    },
+    {
+      "id": "penn-research",
+      "name": "Penn Research (OVPR)",
+      "exportName": null,
+      "parentUnit": "Penn",
+      "bucket": "Office",
+      "subhead": "Research news and updates",
+      "newsUrl": "https://research.upenn.edu/about/news-updates/",
+      "extraUrls": null,
+      "magazineUrl": null,
+      "notes": "",
       "feedUrl": null
     }
   ]
