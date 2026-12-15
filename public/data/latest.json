@@ -103,7 +103,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-12T07:23:08.052516Z",
@@ -268,10 +268,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.dental.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://www.dental.upenn.edu/feed/"
     },
     {
@@ -573,10 +573,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -678,10 +678,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -843,10 +843,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -980,10 +980,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -1145,10 +1145,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.engineering.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://www.engineering.upenn.edu/feed/"
     },
     {
@@ -1450,10 +1450,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -1626,7 +1626,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -1931,10 +1931,10 @@
           ],
           "feedUrl": "https://news.wharton.upenn.edu/feed/",
           "source": "feed:https://news.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://news.wharton.upenn.edu/feed/"
     },
     {
@@ -2021,72 +2021,17 @@
           "source": "html"
         }
       ],
-      "lastError": "",
+      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://www.design.upenn.edu/news",
       "_cache": {
         "news": {
-          "items": [
-            {
-              "title": "Story | 12.14.2026 A Penn Architectural Icon Is Renewed",
-              "link": "https://www.design.upenn.edu/post/penn-architectural-icon-renewed",
-              "date": "2026-12-14",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.14.2026 The Advantages of Low-Stakes Networking",
-              "link": "https://www.design.upenn.edu/post/advantages-low-stakes-networking",
-              "date": "2026-12-14",
-              "dek": ""
-            },
-            {
-              "title": "In the Media | 12.07.2026 This artist leaves his sketches in secret at restaurants and bars across Philly Stephen Onewo joins a grand tradition of visual communication, says Ken Lum. The Philadelphia Inquirer ($)",
-              "link": "https://www.inquirer.com/arts/stephen-onewo-tiktok-sketch-artist-20261204.html",
-              "date": "2026-12-07",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.07.2026 ASim2026 Publication: 3D-Printed Clay Envelope for Moisture Removal",
-              "link": "https://www.design.upenn.edu/post/asim2026-publication-3d-printed-clay-envelope-moisture-removal",
-              "date": "2026-12-07",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.07.2026 ASim2026 Publication: Thermal Shelters for Fossil Preservation",
-              "link": "https://www.design.upenn.edu/post/asim2026-publication-thermal-shelters-fossil-preservation",
-              "date": "2026-12-07",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.03.2026 Job Search Ethics",
-              "link": "https://www.design.upenn.edu/post/job-search-ethics",
-              "date": "2026-12-03",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.03.2026 'Design With Nature Now' Travels to Vietnam",
-              "link": "https://www.design.upenn.edu/post/design-nature-now-travels-vietnam",
-              "date": "2026-12-03",
-              "dek": ""
-            },
-            {
-              "title": "Story | 12.02.2026 Laia Mogas-Soldevila at Cornell's Thought Summit on “Adapting to Climate Uncertainty through AI-Enabled Microbial Systems Design”",
-              "link": "https://www.design.upenn.edu/post/laia-mogas-soldevila-cornells-thought-summit-adapting-climate-uncertainty-through-ai-enabled",
-              "date": "2026-12-02",
-              "dek": ""
-            },
-            {
-              "title": "Story | 11.25.2026 Weitzman Architecture PhD Students and Alumni at ACADIA 2026",
-              "link": "https://www.design.upenn.edu/post/weitzman-architecture-phd-students-and-alumni-acadia-2026",
-              "date": "2026-11-25",
-              "dek": ""
-            }
-          ],
+          "items": [],
           "feedUrl": null,
-          "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "source": "",
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-15T10:31:59.047905Z",
-      "lastSource": "html"
+      "lastSource": ""
     },
     {
       "id": "appc",
@@ -2189,7 +2134,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-14T05:27:51.793394Z",
@@ -2354,10 +2299,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://knowledge.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://knowledge.wharton.upenn.edu/feed/"
     },
     {
@@ -2477,10 +2422,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -2573,7 +2518,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -2629,7 +2574,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-12T07:23:08.052516Z",
@@ -2725,7 +2670,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -2890,10 +2835,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -3198,10 +3143,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -3302,7 +3247,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-10T05:23:38.238084Z",
@@ -3439,10 +3384,10 @@
           ],
           "feedUrl": "https://pennovation.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -3604,10 +3549,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://katz.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://katz.sas.upenn.edu/rss.xml"
     },
     {
@@ -3769,10 +3714,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -3934,10 +3879,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.fels.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://www.fels.upenn.edu/rss.xml"
     },
     {
@@ -3952,12 +3897,20 @@
       "notes": "",
       "posts": [
         {
+          "title": "Public Sphere / Microsphere: How to Occupy Structures?",
+          "link": "https://icaphila.org/events/public-sphere-microsphere-how-to-occupy-structures/",
+          "date": "2026-12-14",
+          "dek": "Institute of Contemporary Art, University of Pennsylvania (ICA) and the Tyler School of Art and Architecture’s Center for Art and Creative Exchange (CACE) partner to present “Public Sphere / Microsphere,” a conversation series exploring what potential resides in local, community-",
+          "stream": "news",
+          "source": "feed:https://icaphila.org/feed/rss/"
+        },
+        {
           "title": "Solo Exhibitions of Allison Janae Hamilton and Oliver Husain Anchor ICA Philadelphia’s Spring 2027 Season",
           "link": "https://icaphila.org/press_releases/solo-exhibitions-of-allison-janae-hamilton-and-oliver-husain-anchor-ica-philadelphias-spring-2027-season/",
           "date": "2026-11-23",
           "dek": "Featuring the Premiere of Hamilton’s New Film Holler and Husain’s First U.S. Solo Presentation, ICA’s Spring Season Explores Personal and Collective Memory Today, the Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) announces its spring 2027 seas",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "Allison Janae Hamilton: A Slow Drag for the Conjure Women",
@@ -3965,7 +3918,7 @@
           "date": "2026-11-20",
           "dek": "Allison Janae Hamilton: A Slow Drag for the Conjure Women brings together works spanning film, sculpture, photography, and installation that reflect the artist’s longstanding engagement with the landscapes, histories, and cultural traditions of the rural American South. Through f",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "Waste Scenes: Speculation, Labor, and Artistic Production",
@@ -3973,7 +3926,7 @@
           "date": "2026-11-20",
           "dek": "This panel discussion brings together artists exploring new models for artistic production, and their ecological, social, and political implications. The conversation will consider the labor and material histories embedded in everyday objects and investigate new ways of engaging ",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "“Sites of Remembrance” Documentary History Project for Youth 2026",
@@ -3981,7 +3934,7 @@
           "date": "2026-11-20",
           "dek": "Join Scribe Video Center and ICA for a screening celebrating the work of young filmmakers participating in the 2026 Documentary History Project for Youth, an annual digital media production workshop for local middle and high school students. Responding to this year’s theme, “Site",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "Oliver Husain: Big Statue",
@@ -3989,7 +3942,7 @@
           "date": "2026-11-18",
           "dek": "Oliver Husain: Big Statue marks the Toronto-based artist and filmmaker’s first U.S. solo exhibition, bringing together three major installations that examine how layered histories and built-space influence cultural memory. Husain’s multidisciplinary practice combines historical r",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "ICA Philadelphia Chief Curator Hallie Ringle Named 2027 Center for Curatorial Leadership Fellow",
@@ -3997,7 +3950,7 @@
           "date": "2026-11-18",
           "dek": "The Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) is pleased to announce that Hallie Ringle, Daniel and Brett Sundheim Chief Curator, has been selected as a 2027 Fellow of the Center for Curatorial Leadership (CCL). Ringle is the first curator",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "Sachs Lecture in Contemporary Art History | Shivani Shedde: “Militant Assemblies: Architecture and the Art of Afro-Asian Negotiation",
@@ -4005,7 +3958,7 @@
           "date": "2026-11-11",
           "dek": "In conjunction with the exhibition The Condition of Being Near, architectural historian Shivani Shedde will examine a lesser explored aspect of Afro-Asian studies: meetings, congregations, conferences, assemblies that brought African, Asian, and South American activists together ",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "Performance | Wilmer Wilson IV: Skirl (III)",
@@ -4013,7 +3966,7 @@
           "date": "2026-11-02",
           "dek": "In this performance, Wilmer Wilson IV inhabits sculptures in his exhibition at the ICA and even embeds himself within walls of the institution itself. Wilson will activate these concealed spaces drawing on an episode from his own life, when, over the course of several weeks, he c",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         },
         {
           "title": "The New York Times: The Stars of This Philadelphia Exhibition? Squirrels.",
@@ -4021,28 +3974,81 @@
           "date": "2026-10-30",
           "dek": "After a squirrel invaded his home, Wilmer Wilson IV decided to research everything about the creature. The result is a solo show titled “SKIRL!” By Annabel Keenan Published October 30, 2026. On Valentine’s Day 2023, the artist Wilmer Wilson IV discovered an uninvited guest in his",
           "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
-        },
-        {
-          "title": "Paint The Dance Floor: Cut Up",
-          "link": "https://icaphila.org/events/paint-the-dance-floor-cut-up/",
-          "date": "2026-10-20",
-          "dek": "Join us for ICA’s annual dance party headlined by Bearcat, a London-born DJ, producer, performance artist and co-founder of SELTZER, a night born out of DIY spaces in West Philadelphia prioritizing queer, black, and brown experimental club DJs and artists. Take a break from danci",
-          "stream": "news",
-          "source": "feed:https://icaphila.org/feed/"
+          "source": "feed:https://icaphila.org/feed/rss/"
         }
       ],
-      "lastError": "Latest check returned no articles; showing earlier results. Page looks blocked or empty (https://icaphila.org/press/)",
+      "lastError": "",
       "_cache": {
         "news": {
-          "items": [],
+          "items": [
+            {
+              "title": "Public Sphere / Microsphere: How to Occupy Structures?",
+              "link": "https://icaphila.org/events/public-sphere-microsphere-how-to-occupy-structures/",
+              "date": "2026-12-14",
+              "dek": "Institute of Contemporary Art, University of Pennsylvania (ICA) and the Tyler School of Art and Architecture’s Center for Art and Creative Exchange (CACE) partner to present “Public Sphere / Microsphere,” a conversation series exploring what potential resides in local, community-"
+            },
+            {
+              "title": "Solo Exhibitions of Allison Janae Hamilton and Oliver Husain Anchor ICA Philadelphia’s Spring 2027 Season",
+              "link": "https://icaphila.org/press_releases/solo-exhibitions-of-allison-janae-hamilton-and-oliver-husain-anchor-ica-philadelphias-spring-2027-season/",
+              "date": "2026-11-23",
+              "dek": "Featuring the Premiere of Hamilton’s New Film Holler and Husain’s First U.S. Solo Presentation, ICA’s Spring Season Explores Personal and Collective Memory Today, the Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) announces its spring 2027 seas"
+            },
+            {
+              "title": "Allison Janae Hamilton: A Slow Drag for the Conjure Women",
+              "link": "https://icaphila.org/exhibitions/allison-janae-hamilton-a-slow-drag-for-the-conjure-women/",
+              "date": "2026-11-20",
+              "dek": "Allison Janae Hamilton: A Slow Drag for the Conjure Women brings together works spanning film, sculpture, photography, and installation that reflect the artist’s longstanding engagement with the landscapes, histories, and cultural traditions of the rural American South. Through f"
+            },
+            {
+              "title": "Waste Scenes: Speculation, Labor, and Artistic Production",
+              "link": "https://icaphila.org/events/waste-scenes-speculation-labor-and-artistic-production/",
+              "date": "2026-11-20",
+              "dek": "This panel discussion brings together artists exploring new models for artistic production, and their ecological, social, and political implications. The conversation will consider the labor and material histories embedded in everyday objects and investigate new ways of engaging "
+            },
+            {
+              "title": "“Sites of Remembrance” Documentary History Project for Youth 2026",
+              "link": "https://icaphila.org/events/sites-of-remembrance-documentary-history-project-for-youth-2026/",
+              "date": "2026-11-20",
+              "dek": "Join Scribe Video Center and ICA for a screening celebrating the work of young filmmakers participating in the 2026 Documentary History Project for Youth, an annual digital media production workshop for local middle and high school students. Responding to this year’s theme, “Site"
+            },
+            {
+              "title": "Oliver Husain: Big Statue",
+              "link": "https://icaphila.org/exhibitions/oliver-husain-big-statue/",
+              "date": "2026-11-18",
+              "dek": "Oliver Husain: Big Statue marks the Toronto-based artist and filmmaker’s first U.S. solo exhibition, bringing together three major installations that examine how layered histories and built-space influence cultural memory. Husain’s multidisciplinary practice combines historical r"
+            },
+            {
+              "title": "ICA Philadelphia Chief Curator Hallie Ringle Named 2027 Center for Curatorial Leadership Fellow",
+              "link": "https://icaphila.org/press/ica-philadelphia-chief-curator-hallie-ringle-named-2027-center-for-curatorial-leadership-fellow/",
+              "date": "2026-11-18",
+              "dek": "The Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) is pleased to announce that Hallie Ringle, Daniel and Brett Sundheim Chief Curator, has been selected as a 2027 Fellow of the Center for Curatorial Leadership (CCL). Ringle is the first curator"
+            },
+            {
+              "title": "Sachs Lecture in Contemporary Art History | Shivani Shedde: “Militant Assemblies: Architecture and the Art of Afro-Asian Negotiation",
+              "link": "https://icaphila.org/events/sachs-lecture-in-contemporary-art-history-shivani-shedde-militant-assemblies-architecture-and-the-art-of-afro-asian-negotiation/",
+              "date": "2026-11-11",
+              "dek": "In conjunction with the exhibition The Condition of Being Near, architectural historian Shivani Shedde will examine a lesser explored aspect of Afro-Asian studies: meetings, congregations, conferences, assemblies that brought African, Asian, and South American activists together "
+            },
+            {
+              "title": "Performance | Wilmer Wilson IV: Skirl (III)",
+              "link": "https://icaphila.org/events/performance-wilmer-wilson-iv-skirl-iii/",
+              "date": "2026-11-02",
+              "dek": "In this performance, Wilmer Wilson IV inhabits sculptures in his exhibition at the ICA and even embeds himself within walls of the institution itself. Wilson will activate these concealed spaces drawing on an episode from his own life, when, over the course of several weeks, he c"
+            },
+            {
+              "title": "The New York Times: The Stars of This Philadelphia Exhibition? Squirrels.",
+              "link": "https://icaphila.org/press/new-york-times-the-stars-of-this-philadelphia-exhibition-squirrels/",
+              "date": "2026-10-30",
+              "dek": "After a squirrel invaded his home, Wilmer Wilson IV decided to research everything about the creature. The result is a solo show titled “SKIRL!” By Annabel Keenan Published October 30, 2026. On Valentine’s Day 2023, the artist Wilmer Wilson IV discovered an uninvited guest in his"
+            }
+          ],
           "feedUrl": "https://icaphila.org/feed/",
-          "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "source": "feed:https://icaphila.org/feed/rss/",
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-13T05:47:29.030347Z",
-      "lastSource": ""
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSource": "feed:https://icaphila.org/feed/rss/"
     },
     {
       "id": "the-lauder-institute",
@@ -4203,10 +4209,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://lauder.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://lauder.wharton.upenn.edu/feed/"
     },
     {
@@ -4299,7 +4305,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-11T06:21:24.407871Z",
@@ -4464,10 +4470,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://fisher.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://fisher.wharton.upenn.edu/feed/"
     },
     {
@@ -4615,10 +4621,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pores.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://pores.upenn.edu/rss.xml"
     },
     {
@@ -4799,7 +4805,7 @@
           "items": [],
           "feedUrl": "https://snfpaideia.upenn.edu/feed/",
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -5104,10 +5110,10 @@
           ],
           "feedUrl": "https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
           "source": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt"
     },
     {
@@ -5269,10 +5275,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pricelab.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://pricelab.sas.upenn.edu/rss.xml"
     },
     {
@@ -5434,10 +5440,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -5700,10 +5706,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -5884,7 +5890,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-12T07:23:08.052516Z",
@@ -6049,10 +6055,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://penniur.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://penniur.upenn.edu/rss.xml"
     },
     {
@@ -6186,10 +6192,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -6370,7 +6376,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-14T05:27:51.793394Z",
@@ -6535,10 +6541,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://writing.upenn.edu/?feed=rss2",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://writing.upenn.edu/?feed=rss2"
     },
     {
@@ -6672,10 +6678,10 @@
           ],
           "feedUrl": "https://perryworldhouse.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -6837,10 +6843,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://platthouse.universitylife.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://platthouse.universitylife.upenn.edu/feed/"
     },
     {
@@ -7021,7 +7027,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -7186,10 +7192,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss"
     },
     {
@@ -7282,7 +7288,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -7447,10 +7453,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -7473,14 +7479,6 @@
           "source": "html"
         },
         {
-          "title": "Kim Bowes: Goodwin Award of Merit",
-          "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
-          "date": "2026-11-13",
-          "dek": "November 13, 2026",
-          "stream": "news",
-          "source": "html"
-        },
-        {
           "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
           "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
           "date": "2026-11-13",
@@ -7489,10 +7487,10 @@
           "source": "html"
         },
         {
-          "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
-          "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
-          "date": "2026-10-29",
-          "dek": "October 29, 2026",
+          "title": "Kim Bowes: Goodwin Award of Merit",
+          "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
+          "date": "2026-11-13",
+          "dek": "November 13, 2026",
           "stream": "news",
           "source": "html"
         },
@@ -7507,6 +7505,14 @@
         {
           "title": "Jeremy McInerney Publishes New Book, \"The Oxford History of the Classical Greek World: Volume I: The Environment and Resources\"",
           "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-oxford-history-classical-greek-world-volume-i",
+          "date": "2026-10-29",
+          "dek": "October 29, 2026",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
+          "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
           "date": "2026-10-29",
           "dek": "October 29, 2026",
           "stream": "news",
@@ -7556,22 +7562,16 @@
               "dek": "December 2, 2026"
             },
             {
-              "title": "Kim Bowes: Goodwin Award of Merit",
-              "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
-              "date": "2026-11-13",
-              "dek": "November 13, 2026"
-            },
-            {
               "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
               "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
               "date": "2026-11-13",
               "dek": "November 13, 2026"
             },
             {
-              "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
-              "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
-              "date": "2026-10-29",
-              "dek": "October 29, 2026"
+              "title": "Kim Bowes: Goodwin Award of Merit",
+              "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
+              "date": "2026-11-13",
+              "dek": "November 13, 2026"
             },
             {
               "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
@@ -7582,6 +7582,12 @@
             {
               "title": "Jeremy McInerney Publishes New Book, \"The Oxford History of the Classical Greek World: Volume I: The Environment and Resources\"",
               "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-oxford-history-classical-greek-world-volume-i",
+              "date": "2026-10-29",
+              "dek": "October 29, 2026"
+            },
+            {
+              "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
+              "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
               "date": "2026-10-29",
               "dek": "October 29, 2026"
             },
@@ -7612,10 +7618,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -7708,7 +7714,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-14T05:27:51.793394Z",
@@ -7873,10 +7879,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pan-school.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://pan-school.sas.upenn.edu/rss.xml"
     },
     {
@@ -8038,10 +8044,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://chibe.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "feed:https://chibe.upenn.edu/feed/"
     },
     {
@@ -8203,10 +8209,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -8368,10 +8374,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -8533,10 +8539,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -8698,10 +8704,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -8863,10 +8869,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -9028,10 +9034,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -9132,7 +9138,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -9325,10 +9331,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -9490,10 +9496,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     },
     {
@@ -9683,23 +9689,23 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T10:31:59.047905Z"
+          "fetchedAt": "2026-12-15T11:50:18.793201Z"
         }
       },
-      "lastSyncAt": "2026-12-15T10:31:59.047905Z",
+      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
       "lastSource": "html"
     }
   ],
-  "lastRefreshAt": "2026-12-15T10:31:59.047905Z",
+  "lastRefreshAt": "2026-12-15T11:50:18.793201Z",
   "refreshErrors": [
     "Annenberg: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.asc.upenn.edu/news-events/news",
     "Vet: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.vet.upenn.edu/all-news/?filter[article_type][]=penn-vet-news",
+    "Weitzman: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.design.upenn.edu/news",
     "APPC: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.annenbergpublicpolicycenter.org/appc-general-news/; HTTP 403 from https://www.annenbergpublicpolicycenter.org/tag/press-releases/",
     "Andrea Mitchell Center: Latest check returned no articles; showing earlier results. HTTP 403 from https://amc.sas.upenn.edu/news",
     "Center for East Asian Studies: Latest check returned no articles; showing earlier results. HTTP 403 from https://ceas.sas.upenn.edu/news",
     "Center for Ethnicity, Race & Immigration: Latest check returned no articles; showing earlier results. HTTP 403 from https://cseri.sas.upenn.edu/news",
     "The Water Center: Latest check returned no articles; showing earlier results. HTTP 403 from https://watercenter.sas.upenn.edu/news",
-    "Institute of Contemporary Art: Latest check returned no articles; showing earlier results. Page looks blocked or empty (https://icaphila.org/press/)",
     "Vagelos Institute for Energy Science: Latest check returned no articles; showing earlier results. HTTP 403 from https://viest.upenn.edu/news",
     "SNF Paideia Program: Latest check returned no articles; showing earlier results. HTTP 403 from https://snfpaideia.upenn.edu/media-center/",
     "Penn Global: Latest check returned no articles; showing earlier results. HTTP 403 from https://global.upenn.edu/penn-global-news/",
@@ -9713,8 +9719,8 @@
   "schemaVersion": 3,
   "collection": {
     "sourceVersion": "0e27b4712465f618a4960a076f089a097c597d4578de4065ffbcbbb8d6320cbb",
-    "runId": "49518407922",
-    "commit": "e2df12885a4a6f1895df2bf8b08f88932771d1ed",
-    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/49518407922"
+    "runId": "49532240947",
+    "commit": "0d7246bbeabd83036332ce1024c13e8365110cea",
+    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/49532240947"
   }
 }
