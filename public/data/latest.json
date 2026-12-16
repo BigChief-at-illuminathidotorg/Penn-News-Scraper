@@ -103,7 +103,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-12T07:23:08.052516Z",
@@ -268,10 +268,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.dental.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://www.dental.upenn.edu/feed/"
     },
     {
@@ -446,138 +446,17 @@
           "source": "html"
         }
       ],
-      "lastError": "",
+      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://www.gse.upenn.edu/news-and-events/news",
       "_cache": {
         "news": {
-          "items": [
-            {
-              "title": "Penn GSE Opens Accelerated Pathway to M.S.Ed. in Artificial Intelligence and Learning Analytics",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-opens-accelerated-pathway-msed-artificial-intelligence-and-learning-analytics",
-              "date": "2026-12-14",
-              "dek": "December 14, 2026"
-            },
-            {
-              "title": "Fate of the Protect College Sports Act far from certain as House nears vote",
-              "link": "https://www.gse.upenn.edu/news/fate-protect-college-sports-act-far-certain-house-nears-vote",
-              "date": "2026-12-14",
-              "dek": "December 14, 2026"
-            },
-            {
-              "title": "Incorporating Sports into Your Lesson Plan",
-              "link": "https://www.gse.upenn.edu/news/incorporating-sports-your-lesson-plan",
-              "date": "2026-12-11",
-              "dek": "December 11, 2026"
-            },
-            {
-              "title": "Richard Ingersoll, Ericka Weathers Selected as Penn Commonwealth-Engaged Scholars",
-              "link": "https://www.gse.upenn.edu/news/richard-ingersoll-ericka-weathers-selected-penn-commonwealth-engaged-scholars",
-              "date": "2026-12-10",
-              "dek": "December 10, 2026"
-            },
-            {
-              "title": "William L. Atkins Leads Executive Doctorate in Higher Education Management Program",
-              "link": "https://www.gse.upenn.edu/news/william-l-atkins-leads-executive-doctorate-higher-education-management-program",
-              "date": "2026-12-09",
-              "dek": "December 09, 2026"
-            },
-            {
-              "title": "Penn GSE’s McGraw Center Partners with EduCon to Bring Leading Education Voices into Conversation",
-              "link": "https://www.gse.upenn.edu/news/penn-gses-mcgraw-center-partners-educon-bring-leading-education-voices-conversation",
-              "date": "2026-12-08",
-              "dek": "December 08, 2026"
-            },
-            {
-              "title": "In the Classroom: “Leadership of Educational Institutions”",
-              "link": "https://www.gse.upenn.edu/news/classroom-leadership-educational-institutions",
-              "date": "2026-12-07",
-              "dek": "December 07, 2026"
-            },
-            {
-              "title": "Penn GSE and City of Philadelphia Launch Early Childhood Policy Fellowship",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-and-city-philadelphia-launch-early-childhood-policy-fellowship",
-              "date": "2026-12-03",
-              "dek": "December 03, 2026"
-            },
-            {
-              "title": "In the Classroom: “Doctoral Proseminar in Educational Research”",
-              "link": "https://www.gse.upenn.edu/news/classroom-doctoral-proseminar-educational-research",
-              "date": "2026-12-01",
-              "dek": "December 01, 2026"
-            },
-            {
-              "title": "In the Classroom: “American Education Reform: History, Policy, Practice”",
-              "link": "https://www.gse.upenn.edu/news/classroom-american-education-reform-history-policy-practice",
-              "date": "2026-11-24",
-              "dek": "November 24, 2026"
-            },
-            {
-              "title": "Preparing Tomorrow’s Educators: Penn GSE Alumni Leaders Share a Vision for the Future of Teaching",
-              "link": "https://www.gse.upenn.edu/news/preparing-tomorrows-educators-penn-gse-alumni-leaders-share-vision-future-teaching",
-              "date": "2026-11-23",
-              "dek": "November 23, 2026"
-            },
-            {
-              "title": "In the Classroom: “Artificial Intelligence, Learning Sciences, and Education Policy Worldwide”",
-              "link": "https://www.gse.upenn.edu/news/classroom-artificial-intelligence-learning-sciences-and-education-policy-worldwide",
-              "date": "2026-11-18",
-              "dek": "November 18, 2026"
-            },
-            {
-              "title": "Coalition for Educational Excellence Brings Together Middle Schoolers to Build Confidence, Community",
-              "link": "https://www.gse.upenn.edu/news/coalition-educational-excellence-brings-together-middle-schoolers-build-confidence-community",
-              "date": "2026-11-17",
-              "dek": "November 17, 2026"
-            },
-            {
-              "title": "In the Classroom: “Economics of Education”",
-              "link": "https://www.gse.upenn.edu/news/classroom-economics-education",
-              "date": "2026-11-12",
-              "dek": "November 12, 2026"
-            },
-            {
-              "title": "2026 McGraw Prize Winners Honored for Expanding Opportunity and Transforming Learning Worldwide",
-              "link": "https://www.gse.upenn.edu/news/2026-mcgraw-prize-winners-honored-expanding-opportunity-and-transforming-learning-worldwide",
-              "date": "2026-11-11",
-              "dek": "November 11, 2026"
-            },
-            {
-              "title": "The Hidden Curriculum of Leadership: How Life Experiences Shape Who We Become as Leaders",
-              "link": "https://www.gse.upenn.edu/news/hidden-curriculum-leadership-how-life-experiences-shape-who-we-become-leaders",
-              "date": "2026-11-11",
-              "dek": "November 11, 2026"
-            },
-            {
-              "title": "New Faculty Publications: October 2026",
-              "link": "https://www.gse.upenn.edu/news/new-faculty-publications-october-2026",
-              "date": "2026-11-09",
-              "dek": "November 09, 2026"
-            },
-            {
-              "title": "In the Classroom: “Citizen Sociolinguistics”",
-              "link": "https://www.gse.upenn.edu/news/classroom-citizen-sociolinguistics",
-              "date": "2026-11-04",
-              "dek": "November 04, 2026"
-            },
-            {
-              "title": "Why Sleep Matters More than We Realize During the Tween Years",
-              "link": "https://www.gse.upenn.edu/news/why-sleep-matters-more-we-realize-during-tween-years",
-              "date": "2026-11-03",
-              "dek": "November 03, 2026"
-            },
-            {
-              "title": "In the Classroom: “Anthropology and Education”",
-              "link": "https://www.gse.upenn.edu/news/classroom-anthropology-and-education",
-              "date": "2026-11-02",
-              "dek": "November 02, 2026"
-            }
-          ],
+          "items": [],
           "feedUrl": null,
-          "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-15T11:50:18.793201Z",
-      "lastSource": "html"
+      "lastSource": ""
     },
     {
       "id": "law",
@@ -591,10 +470,10 @@
       "notes": "Confirmed 2026-08-04: this page is a curated 'Featured' homepage widget with NO date shown anywhere in the DOM for any item (LiveWhale CMS). date_optional is enabled in SITE_RULES so items still surface (using the scrape date as a stand-in), but there's no way to tell how old a given 'Featured' item actually is from this page alone.",
       "posts": [
         {
-          "title": "Teaching Professionals to Ask the Right Questions",
-          "link": "https://www.law.upenn.edu/live/news/19125-teaching-professionals-to-ask-the-right-questions",
-          "date": "2026-12-15",
-          "dek": "Shelby Stanton L’18 teaches General Business Law in the Master in Law program, where she helps professionals from a range of fields engage confidently with the legal side of their work.",
+          "title": "New Book Provides First-Hand Account of Puerto Rico Debt Crisis",
+          "link": "https://www.law.upenn.edu/live/news/19131-new-book-provides-first-hand-account-of-puerto-rico-de",
+          "date": "2026-12-16",
+          "dek": "Promise Land, by Professor David Skeel, details his time on the Financial Oversight and Management Board for Puerto Rico.",
           "undated": true,
           "stream": "news",
           "source": "html"
@@ -641,47 +520,47 @@
         "news": {
           "items": [
             {
-              "title": "Teaching Professionals to Ask the Right Questions",
-              "link": "https://www.law.upenn.edu/live/news/19125-teaching-professionals-to-ask-the-right-questions",
-              "date": "2026-12-15",
-              "dek": "Shelby Stanton L’18 teaches General Business Law in the Master in Law program, where she helps professionals from a range of fields engage confidently with the legal side of their work.",
+              "title": "New Book Provides First-Hand Account of Puerto Rico Debt Crisis",
+              "link": "https://www.law.upenn.edu/live/news/19131-new-book-provides-first-hand-account-of-puerto-rico-de",
+              "date": "2026-12-16",
+              "dek": "Promise Land, by Professor David Skeel, details his time on the Financial Oversight and Management Board for Puerto Rico.",
               "undated": true
             },
             {
               "title": "Defending Indigenous Land and Rights Through Legal Advocacy",
               "link": "https://www.law.upenn.edu/live/news/19115-defending-indigenous-land-and-rights-through-legal",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "Loren Grandelli L’27 (she/her) is from New York City and is working toward a career advocating for Indigenous sovereignty, human rights, and environmental justice.",
               "undated": true
             },
             {
               "title": "Connecting Law and International Studies Through a JD/MA Degree",
               "link": "https://www.law.upenn.edu/live/news/19009-connecting-law-and-international-studies-through-a",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "The Lauder Institute offers JD students at Penn Carey Law the opportunity to earn a Master’s in International Studies from Penn’s School of Arts and Sciences.",
               "undated": true
             },
             {
               "title": "New Certificate of Study in AI and Law",
               "link": "https://www.law.upenn.edu/live/news/18442-new-certificate-of-study-in-ai-and-law",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "The certificate is now available to Penn Carey Law students.",
               "undated": true
             },
             {
               "title": "Rethinking Public Power",
               "link": "https://www.law.upenn.edu/live/news/18469-rethinking-public-power",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "Shelley Welton examines how governments can work alongside private markets to accelerate the clean energy transition through new public renewables models.",
               "undated": true
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -843,10 +722,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -860,6 +739,15 @@
       "magazineUrl": "https://www.nursing.upenn.edu/magazine/",
       "notes": "No dates shown on this page; the monitor keeps the 7 newest stories.",
       "posts": [
+        {
+          "title": "New Fellowships in Palliative Care Nursing",
+          "link": "https://www.nursing.upenn.edu/live/news/4011-new-fellowships-in-palliative-care-nursing",
+          "date": "2026-12-16",
+          "dek": "Congratulations to Penn Nursing’s Jackelyn Boyden, PhD, MPH, RN, Assistant Professor, Department of Family and Community Health; and Patricia Pawlow, PhD, ACNP-BC, Practice Professor, Department of Biobehavioral Health Sciences, for being named 2027 Fellows in Palliative Care Nur",
+          "undated": true,
+          "stream": "news",
+          "source": "html"
+        },
         {
           "title": "Housing Programs for People Living with HIV Linked to Favorable Health Outcomes",
           "link": "https://www.nursing.upenn.edu/live/news/4005-housing-programs-for-people-living-with-hiv-linked",
@@ -913,15 +801,6 @@
           "undated": true,
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "Welcome to the New Conway Scholars",
-          "link": "https://www.nursing.upenn.edu/live/news/3983-welcome-to-the-new-conway-scholars",
-          "date": "2026-12-03",
-          "dek": "Penn Nursing is proud to announce its fourth cohort of Conway Scholars for the 2026–27 academic year. Established through a $1 million grant from the Bedford Falls Foundation – DAF, which was later doubled to extend the duration of funding and expand the total number of scholars ",
-          "undated": true,
-          "stream": "news",
-          "source": "html"
         }
       ],
       "lastError": "",
@@ -929,61 +808,61 @@
         "news": {
           "items": [
             {
+              "title": "New Fellowships in Palliative Care Nursing",
+              "link": "https://www.nursing.upenn.edu/live/news/4011-new-fellowships-in-palliative-care-nursing",
+              "date": "2026-12-16",
+              "dek": "Congratulations to Penn Nursing’s Jackelyn Boyden, PhD, MPH, RN, Assistant Professor, Department of Family and Community Health; and Patricia Pawlow, PhD, ACNP-BC, Practice Professor, Department of Biobehavioral Health Sciences, for being named 2027 Fellows in Palliative Care Nur",
+              "undated": true
+            },
+            {
               "title": "Housing Programs for People Living with HIV Linked to Favorable Health Outcomes",
               "link": "https://www.nursing.upenn.edu/live/news/4005-housing-programs-for-people-living-with-hiv-linked",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "A new Penn Nursing mixed-methods review in AIDS and Behavior synthesizes 22 U.S. and Canadian studies on housing programs for people living with HIV. Housing paired with supportive services was linked to better clinical and care outcomes—including viral suppression, CD4+ counts, ",
               "undated": true
             },
             {
               "title": "Congratulations Dr. Irving!",
               "link": "https://www.nursing.upenn.edu/live/news/4003-congratulations-dr-irving",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "Sharon Y. Irving, PhD, CRNP, FCCM, FAAN, FNAP, FASPEN, the Miriam Stirl Endowed Term Chair in Nutrition and Professor of Pediatric Nursing in the Department of Family and Community Health will serve as the 50th president of the American Society for Parenteral and Enteral Nutritio",
               "undated": true
             },
             {
               "title": "Penn Nursing Receives Insight Into Academia Magazine’s 2027 Excellence in Innovation Award: Health Education (Nursing and Pharmacy)",
               "link": "https://www.nursing.upenn.edu/live/news/4001-penn-nursing-receives-insight-into-academia-magazines-2",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "The University of Pennsylvania School of Nursing (Penn Nursing) has received the 2027 Excellence in Innovation Award: Health Education from Insight Into Academia magazine, the nation’s longest-running publication advancing best practices in higher education.",
               "undated": true
             },
             {
               "title": "New Report from Penn Nursing and TIAA Institute Warns of Mounting Financial Crisis for Family Caregivers",
               "link": "https://www.nursing.upenn.edu/live/news/3992-new-report-from-penn-nursing-and-tiaa-institute",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "On the heels of a viral Saturday Night Live sketch that has focused attention on the plight of more than 59 million unpaid family caregivers (most of whom are women), Penn Nursing and the TIAA Institute have released a report with wide-ranging policy recommendations to ease the f",
               "undated": true
             },
             {
               "title": "Pervasive Issues Threaten Progress on Nurse Work Environments",
               "link": "https://www.nursing.upenn.edu/live/news/3984-pervasive-issues-threaten-progress-on-nurse-work",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "The state of the nursing workforce has stabilized significantly since the crisis it faced during the COVID-19 pandemic, but issues such as burnout, workplace violence and gaps in staffing remain at alarming levels, according to a national survey of nearly 12,000 nurses.",
               "undated": true
             },
             {
               "title": "Career Development Award",
               "link": "https://www.nursing.upenn.edu/live/news/3995-career-development-award",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "Sue Hyon Kim, MSN, RN, a Penn Nursing doctoral student, was named an Emerging Liver Advanced Practice Provider by the American Association for the Study of Liver Diseases (AASLD) Foundation for her work in alcohol-associated liver disease and liver transplantation. This competiti",
-              "undated": true
-            },
-            {
-              "title": "Welcome to the New Conway Scholars",
-              "link": "https://www.nursing.upenn.edu/live/news/3983-welcome-to-the-new-conway-scholars",
-              "date": "2026-12-15",
-              "dek": "Penn Nursing is proud to announce its fourth cohort of Conway Scholars for the 2026–27 academic year. Established through a $1 million grant from the Bedford Falls Foundation – DAF, which was later doubled to extend the duration of funding and expand the total number of scholars ",
               "undated": true
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -997,6 +876,22 @@
       "magazineUrl": "https://magazine.seas.upenn.edu/",
       "notes": "URL fixed 2026-08-04: old engineering.upenn.edu/stories/ domain is dead/wrong, current site is www.seas.upenn.edu/stories/ (WordPress). Byline pattern is 'Category, Category / Month D, YYYY' as plain text, not a <time> element.",
       "posts": [
+        {
+          "title": "Shu Yang Awarded Humboldt Research Award",
+          "link": "https://www.engineering.upenn.edu/stories/shu-yang-awarded-humboldt-research-award/",
+          "date": "2026-12-15",
+          "dek": "Shu Yang, Joseph Bordogna Professor in Materials Science and Engineering, has been awarded the Humboldt Research Award by the Alexander von Humboldt Foundation, recognizing her contributions to her field and their implications for real-world impact.",
+          "stream": "news",
+          "source": "feed:https://www.engineering.upenn.edu/feed/"
+        },
+        {
+          "title": "Rethinking How Certain Cancer Cells Grow",
+          "link": "https://www.engineering.upenn.edu/stories/rethinking-how-certain-cancer-cells-grow/",
+          "date": "2026-12-15",
+          "dek": "A new study challenges the current understanding of how certain cancerous proteins transmit tumor-promoting signals, potentially redirecting the search for new treatments.",
+          "stream": "news",
+          "source": "feed:https://www.engineering.upenn.edu/feed/"
+        },
         {
           "title": "Dan Huh Named 2026 NAI Fellow",
           "link": "https://www.engineering.upenn.edu/stories/dan-huh-named-2026-nai-fellow/",
@@ -1060,28 +955,24 @@
           "dek": "Bone can withstand millions of cycles of everyday loading without breaking. Researchers in the Tertuliano Lab are uncovering how its nanoscale architecture slows crack growth, revealing design principles that could help engineers build tougher, more durable materials.",
           "stream": "news",
           "source": "feed:https://www.engineering.upenn.edu/feed/"
-        },
-        {
-          "title": "Penn Engineers Uncover How Some Cancer Drugs Accidentally Help Cancer Cells Survive",
-          "link": "https://www.engineering.upenn.edu/stories/penn-engineers-uncover-how-some-cancer-drugs-accidentally-help-cancer-cells-survive/",
-          "date": "2026-12-03",
-          "dek": "Two studies reveal how blocking certain cancer-driving proteins can inadvertently restore cells’ survival signals, pointing toward strategies for more effective therapies.",
-          "stream": "news",
-          "source": "feed:https://www.engineering.upenn.edu/feed/"
-        },
-        {
-          "title": "Computer Science Combined with a Passion for the Arts",
-          "link": "https://www.engineering.upenn.edu/stories/computer-science-combined-with-a-passion-for-the-arts/",
-          "date": "2026-12-02",
-          "dek": "From liberal arts to computer science, Frank Zhu has charted a varied and adventurous path. But it wasn’t until he came to the University of Pennsylvania that he discovered his passion for the visual arts, starting at the Arthur Ross Gallery. Zhu is in his second year of the Mast",
-          "stream": "news",
-          "source": "feed:https://www.engineering.upenn.edu/feed/"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Shu Yang Awarded Humboldt Research Award",
+              "link": "https://www.engineering.upenn.edu/stories/shu-yang-awarded-humboldt-research-award/",
+              "date": "2026-12-15",
+              "dek": "Shu Yang, Joseph Bordogna Professor in Materials Science and Engineering, has been awarded the Humboldt Research Award by the Alexander von Humboldt Foundation, recognizing her contributions to her field and their implications for real-world impact."
+            },
+            {
+              "title": "Rethinking How Certain Cancer Cells Grow",
+              "link": "https://www.engineering.upenn.edu/stories/rethinking-how-certain-cancer-cells-grow/",
+              "date": "2026-12-15",
+              "dek": "A new study challenges the current understanding of how certain cancerous proteins transmit tumor-promoting signals, potentially redirecting the search for new treatments."
+            },
             {
               "title": "Dan Huh Named 2026 NAI Fellow",
               "link": "https://www.engineering.upenn.edu/stories/dan-huh-named-2026-nai-fellow/",
@@ -1129,26 +1020,14 @@
               "link": "https://www.engineering.upenn.edu/stories/what-bone-can-teach-us-about-designing-stronger-materials/",
               "date": "2026-12-04",
               "dek": "Bone can withstand millions of cycles of everyday loading without breaking. Researchers in the Tertuliano Lab are uncovering how its nanoscale architecture slows crack growth, revealing design principles that could help engineers build tougher, more durable materials."
-            },
-            {
-              "title": "Penn Engineers Uncover How Some Cancer Drugs Accidentally Help Cancer Cells Survive",
-              "link": "https://www.engineering.upenn.edu/stories/penn-engineers-uncover-how-some-cancer-drugs-accidentally-help-cancer-cells-survive/",
-              "date": "2026-12-03",
-              "dek": "Two studies reveal how blocking certain cancer-driving proteins can inadvertently restore cells’ survival signals, pointing toward strategies for more effective therapies."
-            },
-            {
-              "title": "Computer Science Combined with a Passion for the Arts",
-              "link": "https://www.engineering.upenn.edu/stories/computer-science-combined-with-a-passion-for-the-arts/",
-              "date": "2026-12-02",
-              "dek": "From liberal arts to computer science, Frank Zhu has charted a varied and adventurous path. But it wasn’t until he came to the University of Pennsylvania that he discovered his passion for the visual arts, starting at the Arthur Ross Gallery. Zhu is in his second year of the Mast"
             }
           ],
           "feedUrl": null,
           "source": "feed:https://www.engineering.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://www.engineering.upenn.edu/feed/"
     },
     {
@@ -1162,6 +1041,14 @@
       "magazineUrl": null,
       "notes": "",
       "posts": [
+        {
+          "title": "Dr. Ram Cnaan named co-editor in chief of Voluntary Sector Review",
+          "link": "https://sp2.upenn.edu/news/dr-ram-cnaan-named-co-editor-in-chief-of-voluntary-sector-review/",
+          "date": "2026-12-15",
+          "dek": "Professor Ram A. Cnaan, PhD, MSW, has been named co-editor in chief of Voluntary Sector Review, effective January 1.",
+          "stream": "news",
+          "source": "html"
+        },
         {
           "title": "Three from SP2 named 2026-2027 Penn Commonwealth-Engaged Scholars",
           "link": "https://sp2.upenn.edu/news/three-from-sp2-named-penn-commonwealth-engaged-scholars/",
@@ -1313,20 +1200,18 @@
           "dek": "A new national study coauthored by Dr. Steven Marcus found that Medicaid enrollees with both autism and substance use disorder face higher risks of overdose…",
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "Bans on screen time will uniquely affect students of color",
-          "link": "https://www.brookings.edu/articles/bans-on-screen-time-will-uniquely-affect-students-of-color-the-techtank-podcast/",
-          "date": "2026-09-09",
-          "dek": "Dr. Desmond Patton joined the Brookings Institution’s TechTank Podcast to discuss how restrictions on screen time and social media may disproportionately affect students of color,…",
-          "stream": "news",
-          "source": "html"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Dr. Ram Cnaan named co-editor in chief of Voluntary Sector Review",
+              "link": "https://sp2.upenn.edu/news/dr-ram-cnaan-named-co-editor-in-chief-of-voluntary-sector-review/",
+              "date": "2026-12-15",
+              "dek": "Professor Ram A. Cnaan, PhD, MSW, has been named co-editor in chief of Voluntary Sector Review, effective January 1."
+            },
             {
               "title": "Three from SP2 named 2026-2027 Penn Commonwealth-Engaged Scholars",
               "link": "https://sp2.upenn.edu/news/three-from-sp2-named-penn-commonwealth-engaged-scholars/",
@@ -1440,20 +1325,14 @@
               "link": "https://ldi.upenn.edu/our-work/research-updates/higher-overdose-risk-and-less-care-for-people-with-autism-and-substance-use-disorder/",
               "date": "2026-09-16",
               "dek": "A new national study coauthored by Dr. Steven Marcus found that Medicaid enrollees with both autism and substance use disorder face higher risks of overdose…"
-            },
-            {
-              "title": "Bans on screen time will uniquely affect students of color",
-              "link": "https://www.brookings.edu/articles/bans-on-screen-time-will-uniquely-affect-students-of-color-the-techtank-podcast/",
-              "date": "2026-09-09",
-              "dek": "Dr. Desmond Patton joined the Brookings Institution’s TechTank Podcast to discuss how restrictions on screen time and social media may disproportionately affect students of color,…"
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -1467,6 +1346,22 @@
       "magazineUrl": "https://www.vet.upenn.edu/bellwether-magazine/",
       "notes": "2026-11-04: filtered Penn Vet News listing (the old page mixed in outside coverage).",
       "posts": [
+        {
+          "title": "Penn Vet Gene Therapy Study Advances Potential Treatment for Inherited Blindness Toward HumanClinical Trials",
+          "link": "https://www.vet.upenn.edu/penn-vet-gene-therapy-study-advances-potential-treatment-for-inherited-blindness-toward-humanclinical-trials/",
+          "date": "2026-12-15",
+          "dek": "Penn Vet researchers report that experimental retinal gene therapy OPGx-RHO protects retinal cells in dogs, supporting development toward human trials.",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "The Memory of a Special Horse Becomes a Legacy of Education and Care",
+          "link": "https://www.vet.upenn.edu/the-memory-of-a-special-horse-becomes-a-legacy-of-education-and-care/",
+          "date": "2026-12-14",
+          "dek": "In memory of her beloved horse Grafiet Gabriel, Cindy Mattern supports Penn Vet students through equine training models and a veterinary education fund.",
+          "stream": "news",
+          "source": "html"
+        },
         {
           "title": "Amy Johnson Receives 2026 Distinguished Educator Award from the American Association of Equine Practitioners",
           "link": "https://www.vet.upenn.edu/amy-johnson-aaep-distinguished-educator-award-2026/",
@@ -1594,43 +1489,128 @@
           "dek": "Using a cancer patient’s own T cells, Matthew Atherton is developing immune therapies for veterinary use.",
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "Penn Vet Announces the Appointment of Deborah Wei Dayton to its Board of Advisors",
-          "link": "https://www.vet.upenn.edu/penn-vet-announces-the-appointment-of-deborah-wei-dayton-to-its-board-of-advisors/",
-          "date": "2026-09-14",
-          "dek": "Dayton brings decades of business leadership experience, a commitment to sustainability, and a personal passion for animal welfare to her new role.",
-          "stream": "news",
-          "source": "html"
-        },
-        {
-          "title": "Internationally Recognized Parasitologist from the University of Pennsylvania’s School of Veterinary Medicine Named 2027 Recipient of Molecular Parasitology Award",
-          "link": "https://www.vet.upenn.edu/internationally-recognized-immunologist-from-the-university-of-pennsylvanias-school-of-veterinary-medicine-named-2026-recipient-of-molecular-parasitology-award/",
-          "date": "2026-09-08",
-          "dek": "Boris Striepen, PhD, has received the 2026 Molecular Parasitology Award for his research on Cryptosporidium parvum, which causes the zoonotic disease cryptosporidiosis.",
-          "stream": "news",
-          "source": "html"
-        },
-        {
-          "title": "A Legacy Born at Ground Zero",
-          "link": "https://www.vet.upenn.edu/a-legacy-born-at-ground-zero/",
-          "date": "2026-09-03",
-          "dek": "A look back at Penn Vet Working Dog Center’s origin and growth.",
-          "stream": "news",
-          "source": "html"
         }
       ],
-      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://www.vet.upenn.edu/all-news/?filter[article_type][]=penn-vet-news",
+      "lastError": "",
       "_cache": {
         "news": {
-          "items": [],
+          "items": [
+            {
+              "title": "Penn Vet Gene Therapy Study Advances Potential Treatment for Inherited Blindness Toward HumanClinical Trials",
+              "link": "https://www.vet.upenn.edu/penn-vet-gene-therapy-study-advances-potential-treatment-for-inherited-blindness-toward-humanclinical-trials/",
+              "date": "2026-12-15",
+              "dek": "Penn Vet researchers report that experimental retinal gene therapy OPGx-RHO protects retinal cells in dogs, supporting development toward human trials."
+            },
+            {
+              "title": "The Memory of a Special Horse Becomes a Legacy of Education and Care",
+              "link": "https://www.vet.upenn.edu/the-memory-of-a-special-horse-becomes-a-legacy-of-education-and-care/",
+              "date": "2026-12-14",
+              "dek": "In memory of her beloved horse Grafiet Gabriel, Cindy Mattern supports Penn Vet students through equine training models and a veterinary education fund."
+            },
+            {
+              "title": "Amy Johnson Receives 2026 Distinguished Educator Award from the American Association of Equine Practitioners",
+              "link": "https://www.vet.upenn.edu/amy-johnson-aaep-distinguished-educator-award-2026/",
+              "date": "2026-12-10",
+              "dek": "Penn Vet’s Amy Johnson has received the AAEP’s 2026 Distinguished Educator – Academic Award, recognizing her contributions to educating and training equine veterinarians."
+            },
+            {
+              "title": "Behind the Breakthroughs: Darko Stefanovski",
+              "link": "https://www.vet.upenn.edu/behind-the-breakthroughs-darko-stefanovski/",
+              "date": "2026-12-07",
+              "dek": "Darko Stefanovski uses biomathematical modeling to reveal metabolic processes, advancing understanding of disease and treatment in human and veterinary medicine."
+            },
+            {
+              "title": "A Conversation with Penn Vet’s New Equine Reproduction Faculty: Soledad Martin-Peláez and Mariah Pearson",
+              "link": "https://www.vet.upenn.edu/a-conversation-with-penn-vets-new-equine-reproduction-faculty-soledad-martin-pelaez-and-mariah-pearson/",
+              "date": "2026-11-30",
+              "dek": "New Bolton Center faculty members Soledad Martín-Peláez and Mariah Pearson discuss their approaches to equine fertility, reproductive research, and training future veterinarians."
+            },
+            {
+              "title": "Penn Vet Wildlife Futures’ First Findings in a Major Study of Wild Turkey Health",
+              "link": "https://www.vet.upenn.edu/penn-vet-wildlife-futures-first-findings-in-a-major-study-of-wild-turkey-health/",
+              "date": "2026-11-09",
+              "dek": "Faculty In This Story If you’ve gone wandering in the wilds of Pennsylvania and thought you saw a wild turkey wearing a backpack, it wasn’t a fowl from outer space, and it wasn’t your imagination. That backpack was actually a GPS transmitter device, and what you saw…"
+            },
+            {
+              "title": "Vet’s Animal Welfare and Behavior Program – Putting Passion into Practice",
+              "link": "https://www.vet.upenn.edu/animal-welfare-behavior-passion-practice/",
+              "date": "2026-11-02",
+              "dek": "Cameron Krier Massey worked as a lawyer and Washington, D.C. lobbyist for over 15 years, focusing on policies impacting human health. But after moving to a working farm and raising goats and sheep of her own, she found herself wondering if her professional skills and expertise mi"
+            },
+            {
+              "title": "Ryan Critical Care Team Gives a Rescue Puppy a Second Chance at a Well-Loved Life",
+              "link": "https://www.vet.upenn.edu/ryan-critical-care-team-gives-a-rescue-puppy-a-second-chance/",
+              "date": "2026-10-29",
+              "dek": "Rescue puppy Murphy received a second chance at life thanks to mechanical ventilation, round-the-clock care, and the dedication of Penn Vet’s Ryan Hospital critical care team."
+            },
+            {
+              "title": "Matthew Atherton Receives 2026 Zoetis Award for Veterinary Research Excellence at Annual Research Retreat",
+              "link": "https://www.vet.upenn.edu/matthew-atherton-receives-2026-zoetis-award-for-veterinary-research-excellenceat-annual-research-retreat/",
+              "date": "2026-10-27",
+              "dek": "Atherton is engineering canine T cells to fight cancer, and his first clinical trial is nearly ready."
+            },
+            {
+              "title": "Falling “More in Love with Veterinary Medicine” on the Trip of a Lifetime",
+              "link": "https://www.vet.upenn.edu/falling-more-in-love-with-veterinary-medicine-on-the-trip-of-a-lifetime/",
+              "date": "2026-10-22",
+              "dek": "Cabre Capalongo, V’29, had envisioned a future in companion animal medicine. But then a life-changing trip to Africa opened up a whole world of animals she could help."
+            },
+            {
+              "title": "Penn Vet Researchers Reveal Conserved and Species-Specific Architecture of Retinal Photoreceptors",
+              "link": "https://www.vet.upenn.edu/penn-vet-researchers-reveal-conserved-and-species-specific-architecture-of-retinal-photoreceptors/",
+              "date": "2026-10-21",
+              "dek": "A new Penn Vet study offers the first detailed, side-by-side look at a key light-sensing eye structure across species with implications for treating retinal disease."
+            },
+            {
+              "title": "Penn Vet’s Nicola J. Mason Elected to the National Academy of Medicine",
+              "link": "https://www.vet.upenn.edu/nicola-mason-national-academy-medicine/",
+              "date": "2026-10-20",
+              "dek": "Dr. Nicola Mason Elected to the National Academy of Medicine"
+            },
+            {
+              "title": "New USDA-RFAP Funded Calf and Heifer Facilities at Penn Vet’s Marshak Dairy to Advance Dairy Health and Productivity",
+              "link": "https://www.vet.upenn.edu/new-usda-rfap-funded-calf-and-heifer-facilities-at-penn-vets-marshak-dairy-to-advance-dairy-health-and-productivity/",
+              "date": "2026-10-15",
+              "dek": "A $1.5M USDA grant will support new calf and heifer facilities at the Marshak Dairy"
+            },
+            {
+              "title": "Penn Vet’s Kyla Ortved Named First Recipient of ACVS Rising Star Award",
+              "link": "https://www.vet.upenn.edu/penn-vets-kyla-ortved-named-first-recipient-of-acvs-rising-star-award/",
+              "date": "2026-10-13",
+              "dek": "Kyla Ortved, a large animal surgeon at New Bolton Center, is the first recipient of the ACVS Rising Star Award for excellence in surgery and leadership."
+            },
+            {
+              "title": "Penn Vet Breaks Ground on State-Funded Laboratory to Speed Diagnoses and Strengthen Pennsylvania’s Animal and Public Health",
+              "link": "https://www.vet.upenn.edu/penn-vet-breaks-ground-on-state-funded-laboratory-to-speed-diagnoses-and-strengthen-pennsylvanias-animal-and-public-health/",
+              "date": "2026-10-02",
+              "dek": "New $94M state-funded facility will unite New Bolton Center’s animal diagnostic and equine toxicology labs to expand capacity for animal and public health across Pennsylvania."
+            },
+            {
+              "title": "Rare Russian Trotter Gets Relief Through a Pioneering Penn Vet Surgery",
+              "link": "https://www.vet.upenn.edu/rare-russian-trotter-gets-relief-through-a-pioneering-penn-vet-surgery/",
+              "date": "2026-10-01",
+              "dek": "A filly from a rare Russian breed was born with a condition that seemed to pre-destine her to suffer. But then a determined equine advocate and a pioneering Penn Vet…"
+            },
+            {
+              "title": "One Health, One Campus: Penn Faculty Bring Global Lessons Home from Lisbon",
+              "link": "https://www.vet.upenn.edu/one-health-one-campus-penn-faculty-bring-global-lessons-home-from-lisbon/",
+              "date": "2026-09-29",
+              "dek": "At the 9th World One Health Congress, more than 1,300 scientists, policymakers, and practitioners gathered to advance One Health collaboration."
+            },
+            {
+              "title": "Behind the Breakthroughs: Matthew Atherton",
+              "link": "https://www.vet.upenn.edu/behind-the-breakthroughs-matthew-atherton/",
+              "date": "2026-09-23",
+              "dek": "Using a cancer patient’s own T cells, Matthew Atherton is developing immune therapies for veterinary use."
+            }
+          ],
           "feedUrl": null,
-          "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "html",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-13T05:47:29.030347Z",
-      "lastSource": ""
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
+      "lastSource": "html"
     },
     {
       "id": "wharton",
@@ -1931,10 +1911,10 @@
           ],
           "feedUrl": "https://news.wharton.upenn.edu/feed/",
           "source": "feed:https://news.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://news.wharton.upenn.edu/feed/"
     },
     {
@@ -2027,7 +2007,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-15T10:31:59.047905Z",
@@ -2047,6 +2027,14 @@
       "magazineUrl": null,
       "notes": "2026-11-04: General news plus press releases (the site-wide feed mixes in other posts).",
       "posts": [
+        {
+          "title": "The holiday-suicide myth endures despite evidence that it is false",
+          "link": "https://www.annenbergpublicpolicycenter.org/the-holiday-suicide-myth-endures-despite-evidence-that-it-is-false/",
+          "date": "2026-12-15",
+          "dek": "Dec 15, 2026 Health and Risk Communication",
+          "stream": "news",
+          "source": "html"
+        },
         {
           "title": "As flu cases rise, Americans confident flu vaccine is effective against severe illness",
           "link": "https://www.annenbergpublicpolicycenter.org/as-flu-cases-rise-americans-confident-flu-vaccine-is-effective-against-severe-illness/",
@@ -2120,25 +2108,218 @@
           "source": "html"
         },
         {
-          "title": "Public Knowledge That Alcohol Causes Cancer Rebounds",
-          "link": "https://www.annenbergpublicpolicycenter.org/public-knowledge-that-alcohol-causes-cancer-rebounds/",
-          "date": "2026-10-27",
-          "dek": "Oct 27, 2026 Health and Risk Communication",
+          "title": "Penn Professor Dolores Albarracín Is New Director of Annenberg Public Policy Center",
+          "link": "https://www.annenbergpublicpolicycenter.org/penn-professor-dolores-albarracin-is-new-director-of-annenberg-public-policy-center/",
+          "date": "2026-06-30",
+          "dek": "Jun 30, 2026 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Q&A: APPC Visiting Scholar John Gastil on Democracy and Digital Media",
+          "link": "https://www.annenbergpublicpolicycenter.org/qa-appc-visiting-scholar-john-gastil-on-democracy-and-digital-media/",
+          "date": "2025-04-01",
+          "dek": "Apr 1, 2025 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "APPC Celebrates the Life of Pritzker-Winning Architect Fumihiko Maki, Who Designed Our Home",
+          "link": "https://www.annenbergpublicpolicycenter.org/appc-celebrates-the-life-of-pritzker-winning-architect-fumihiko-maki-who-designed-our-home/",
+          "date": "2024-06-12",
+          "dek": "Jun 12, 2024 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "APPC Celebrates 30 Years of Research and Engagement That Matter",
+          "link": "https://www.annenbergpublicpolicycenter.org/appc-celebrates-30-years-of-research-and-engagement-that-matter/",
+          "date": "2024-04-22",
+          "dek": "Apr 22, 2024 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Kathleen Hall Jamieson Elected to AAAS Board of Directors",
+          "link": "https://www.annenbergpublicpolicycenter.org/kathleen-hall-jamieson-elected-to-aaas-board-of-directors/",
+          "date": "2023-03-15",
+          "dek": "Mar 15, 2023 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Roper Center Honors Jamieson with the 2022 Mitofsky Award",
+          "link": "https://www.annenbergpublicpolicycenter.org/roper-center-honors-jamieson-with-the-2022-mitofsky-award/",
+          "date": "2022-11-23",
+          "dek": "Nov 23, 2022 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Nobel Peace Prize Winner Maria Ressa Delivers Annenberg Lecture on ‘Facts, Truth, Trust’",
+          "link": "https://www.annenbergpublicpolicycenter.org/maria-ressa-nobel-peace-prize-annenberg-lecture-2022/",
+          "date": "2022-11-11",
+          "dek": "Nov 11, 2022 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "At Commencement, Jamieson Hails Penn’s Role in Fighting Pandemic",
+          "link": "https://www.annenbergpublicpolicycenter.org/at-commencement-jamieson-hails-penns-role-in-fighting-pandemic/",
+          "date": "2022-05-24",
+          "dek": "May 24, 2022 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "APPC Welcomes 19 Distinguished Research Fellows",
+          "link": "https://www.annenbergpublicpolicycenter.org/appc-welcomes-19-distinguished-research-fellows/",
+          "date": "2022-05-20",
+          "dek": "May 20, 2022 APPC General News",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Kathleen Hall Jamieson Receives 2022 Mitofsky Award",
+          "link": "https://www.annenbergpublicpolicycenter.org/kathleen-hall-jamieson-receives-2022-mitofsky-award/",
+          "date": "2022-05-06",
+          "dek": "May 6, 2022 APPC General News",
           "stream": "news",
           "source": "html"
         }
       ],
-      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://www.annenbergpublicpolicycenter.org/appc-general-news/; HTTP 403 from https://www.annenbergpublicpolicycenter.org/tag/press-releases/",
+      "lastError": "",
       "_cache": {
         "news": {
-          "items": [],
+          "items": [
+            {
+              "title": "The holiday-suicide myth endures despite evidence that it is false",
+              "link": "https://www.annenbergpublicpolicycenter.org/the-holiday-suicide-myth-endures-despite-evidence-that-it-is-false/",
+              "date": "2026-12-15",
+              "dek": "Dec 15, 2026 Health and Risk Communication"
+            },
+            {
+              "title": "As flu cases rise, Americans confident flu vaccine is effective against severe illness",
+              "link": "https://www.annenbergpublicpolicycenter.org/as-flu-cases-rise-americans-confident-flu-vaccine-is-effective-against-severe-illness/",
+              "date": "2026-12-08",
+              "dek": "Dec 8, 2026 Health and Risk Communication"
+            },
+            {
+              "title": "Addressing social isolation and health in rural communities",
+              "link": "https://www.annenbergpublicpolicycenter.org/addressing-social-isolation-and-health-in-rural-communities/",
+              "date": "2026-12-08",
+              "dek": "Dec 8, 2026 Communication Science"
+            },
+            {
+              "title": "Mpox cases persist in U.S., but public awareness remains low",
+              "link": "https://www.annenbergpublicpolicycenter.org/mpox-cases-persist-in-u-s-but-public-awareness-remains-low/",
+              "date": "2026-11-19",
+              "dek": "Nov 19, 2026 Health and Risk Communication"
+            },
+            {
+              "title": "U.S. loses measles elimination status as knowledge gaps about disease and vaccine persist",
+              "link": "https://www.annenbergpublicpolicycenter.org/u-s-loses-measles-elimination-status-as-knowledge-gaps-about-disease-and-vaccine-persist/",
+              "date": "2026-11-18",
+              "dek": "Nov 18, 2026 Health and Risk Communication"
+            },
+            {
+              "title": "Joe Rogan: A catalyst in the changing landscape of political media",
+              "link": "https://www.annenbergpublicpolicycenter.org/joe-rogan-a-catalyst-in-the-changing-landscape-of-political-media/",
+              "date": "2026-11-18",
+              "dek": "Nov 18, 2026 Leonore Annenberg Institute for Civics"
+            },
+            {
+              "title": "Annenberg Lecture speaker offers hope for a better information economy",
+              "link": "https://www.annenbergpublicpolicycenter.org/annenberg-lecture-speaker-offers-hope-for-a-better-information-economy/",
+              "date": "2026-11-11",
+              "dek": "Nov 11, 2026 Annenberg Center for Advanced Study of Communication"
+            },
+            {
+              "title": "Missouri educator’s lesson plan chosen to teach video on immune system",
+              "link": "https://www.annenbergpublicpolicycenter.org/missouri-educators-lesson-plan-chosen-to-teach-video-on-immune-system/",
+              "date": "2026-11-10",
+              "dek": "Nov 10, 2026 Health and Risk Communication"
+            },
+            {
+              "title": "Fifty years later, cultivation theory continues to evolve",
+              "link": "https://www.annenbergpublicpolicycenter.org/fifty-years-later-cultivation-theory-continues-to-evolve/",
+              "date": "2026-11-10",
+              "dek": "Nov 10, 2026 Annenberg Center for Advanced Study of Communication"
+            },
+            {
+              "title": "Dolores Albarracín Receives Two NIH Awards to Advance AI-Powered Health Interventions",
+              "link": "https://www.annenbergpublicpolicycenter.org/dolores-albarracin-receives-two-nih-awards-to-advance-ai-powered-health-interventions/",
+              "date": "2026-11-03",
+              "dek": "Nov 3, 2026 Communication Science"
+            },
+            {
+              "title": "Penn Professor Dolores Albarracín Is New Director of Annenberg Public Policy Center",
+              "link": "https://www.annenbergpublicpolicycenter.org/penn-professor-dolores-albarracin-is-new-director-of-annenberg-public-policy-center/",
+              "date": "2026-06-30",
+              "dek": "Jun 30, 2026 APPC General News"
+            },
+            {
+              "title": "Q&A: APPC Visiting Scholar John Gastil on Democracy and Digital Media",
+              "link": "https://www.annenbergpublicpolicycenter.org/qa-appc-visiting-scholar-john-gastil-on-democracy-and-digital-media/",
+              "date": "2025-04-01",
+              "dek": "Apr 1, 2025 APPC General News"
+            },
+            {
+              "title": "APPC Celebrates the Life of Pritzker-Winning Architect Fumihiko Maki, Who Designed Our Home",
+              "link": "https://www.annenbergpublicpolicycenter.org/appc-celebrates-the-life-of-pritzker-winning-architect-fumihiko-maki-who-designed-our-home/",
+              "date": "2024-06-12",
+              "dek": "Jun 12, 2024 APPC General News"
+            },
+            {
+              "title": "APPC Celebrates 30 Years of Research and Engagement That Matter",
+              "link": "https://www.annenbergpublicpolicycenter.org/appc-celebrates-30-years-of-research-and-engagement-that-matter/",
+              "date": "2024-04-22",
+              "dek": "Apr 22, 2024 APPC General News"
+            },
+            {
+              "title": "Kathleen Hall Jamieson Elected to AAAS Board of Directors",
+              "link": "https://www.annenbergpublicpolicycenter.org/kathleen-hall-jamieson-elected-to-aaas-board-of-directors/",
+              "date": "2023-03-15",
+              "dek": "Mar 15, 2023 APPC General News"
+            },
+            {
+              "title": "Roper Center Honors Jamieson with the 2022 Mitofsky Award",
+              "link": "https://www.annenbergpublicpolicycenter.org/roper-center-honors-jamieson-with-the-2022-mitofsky-award/",
+              "date": "2022-11-23",
+              "dek": "Nov 23, 2022 APPC General News"
+            },
+            {
+              "title": "Nobel Peace Prize Winner Maria Ressa Delivers Annenberg Lecture on ‘Facts, Truth, Trust’",
+              "link": "https://www.annenbergpublicpolicycenter.org/maria-ressa-nobel-peace-prize-annenberg-lecture-2022/",
+              "date": "2022-11-11",
+              "dek": "Nov 11, 2022 APPC General News"
+            },
+            {
+              "title": "At Commencement, Jamieson Hails Penn’s Role in Fighting Pandemic",
+              "link": "https://www.annenbergpublicpolicycenter.org/at-commencement-jamieson-hails-penns-role-in-fighting-pandemic/",
+              "date": "2022-05-24",
+              "dek": "May 24, 2022 APPC General News"
+            },
+            {
+              "title": "APPC Welcomes 19 Distinguished Research Fellows",
+              "link": "https://www.annenbergpublicpolicycenter.org/appc-welcomes-19-distinguished-research-fellows/",
+              "date": "2022-05-20",
+              "dek": "May 20, 2022 APPC General News"
+            },
+            {
+              "title": "Kathleen Hall Jamieson Receives 2022 Mitofsky Award",
+              "link": "https://www.annenbergpublicpolicycenter.org/kathleen-hall-jamieson-receives-2022-mitofsky-award/",
+              "date": "2022-05-06",
+              "dek": "May 6, 2022 APPC General News"
+            }
+          ],
           "feedUrl": null,
-          "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "html",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-14T05:27:51.793394Z",
-      "lastSource": ""
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
+      "lastSource": "html"
     },
     {
       "id": "knowledge-at-wharton",
@@ -2151,6 +2332,22 @@
       "magazineUrl": null,
       "notes": "2026-10-28: /feed/ returns HTTP 403 (WAF), so feed disabled; scraping the JS-rendered articles page instead.",
       "posts": [
+        {
+          "title": "Why AI Shopping Agents Are Problematic",
+          "link": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+          "date": "2026-12-15",
+          "dek": "Agentic shopping assistants are supposed to zero in on the best product for each customer, but a new study shows they offer wildly inconsistent recommendations. … Read More",
+          "stream": "news",
+          "source": "feed:https://knowledge.wharton.upenn.edu/feed/"
+        },
+        {
+          "title": "How Poor Representation Can Cost U.S. Media Companies",
+          "link": "https://knowledge.wharton.upenn.edu/article/how-poor-representation-can-cost-u-s-media-companies/",
+          "date": "2026-12-15",
+          "dek": "A new index created by Indigenous economist Rebecca Adamson measures the reputational costs of controversial content from Disney and Barnes & Noble. … Read More",
+          "stream": "news",
+          "source": "feed:https://knowledge.wharton.upenn.edu/feed/"
+        },
         {
           "title": "Faculty Prediction Series: Interest Rates, AI, and the 2027 Market Outlook",
           "link": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-interest-rates-ai-and-the-2027-market-outlook/",
@@ -2214,28 +2411,24 @@
           "dek": "David Musto, professor of finance at the Wharton School, reflects on Warren Buffett’s investing philosophy, philanthropy, and legacy at Berkshire Hathaway. … Read More",
           "stream": "news",
           "source": "feed:https://knowledge.wharton.upenn.edu/feed/"
-        },
-        {
-          "title": "Faculty Prediction Series: AI, Layoffs, and the Future of Management in 2027",
-          "link": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-layoffs-and-the-future-of-management-in-2027/",
-          "date": "2026-12-04",
-          "dek": "Peter Cappelli, professor of management at the Wharton School, shares his outlook for layoffs, AI, hybrid work, and leadership in 2027. … Read More",
-          "stream": "news",
-          "source": "feed:https://knowledge.wharton.upenn.edu/feed/"
-        },
-        {
-          "title": "Building Brand Loyalty Through Product and Community",
-          "link": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
-          "date": "2026-12-03",
-          "dek": "Shawn LaRowe, chief product and marketing officer at Pelican Products, discusses product innovation, customer communities, and reaching new audiences. … Read More",
-          "stream": "news",
-          "source": "feed:https://knowledge.wharton.upenn.edu/feed/"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Why AI Shopping Agents Are Problematic",
+              "link": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+              "date": "2026-12-15",
+              "dek": "Agentic shopping assistants are supposed to zero in on the best product for each customer, but a new study shows they offer wildly inconsistent recommendations. … Read More"
+            },
+            {
+              "title": "How Poor Representation Can Cost U.S. Media Companies",
+              "link": "https://knowledge.wharton.upenn.edu/article/how-poor-representation-can-cost-u-s-media-companies/",
+              "date": "2026-12-15",
+              "dek": "A new index created by Indigenous economist Rebecca Adamson measures the reputational costs of controversial content from Disney and Barnes & Noble. … Read More"
+            },
             {
               "title": "Faculty Prediction Series: Interest Rates, AI, and the 2027 Market Outlook",
               "link": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-interest-rates-ai-and-the-2027-market-outlook/",
@@ -2283,26 +2476,14 @@
               "link": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/the-enduring-legacy-of-warren-buffett/",
               "date": "2026-12-04",
               "dek": "David Musto, professor of finance at the Wharton School, reflects on Warren Buffett’s investing philosophy, philanthropy, and legacy at Berkshire Hathaway. … Read More"
-            },
-            {
-              "title": "Faculty Prediction Series: AI, Layoffs, and the Future of Management in 2027",
-              "link": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-layoffs-and-the-future-of-management-in-2027/",
-              "date": "2026-12-04",
-              "dek": "Peter Cappelli, professor of management at the Wharton School, shares his outlook for layoffs, AI, hybrid work, and leadership in 2027. … Read More"
-            },
-            {
-              "title": "Building Brand Loyalty Through Product and Community",
-              "link": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
-              "date": "2026-12-03",
-              "dek": "Shawn LaRowe, chief product and marketing officer at Pelican Products, discusses product innovation, customer communities, and reaching new audiences. … Read More"
             }
           ],
           "feedUrl": null,
           "source": "feed:https://knowledge.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://knowledge.wharton.upenn.edu/feed/"
     },
     {
@@ -2319,6 +2500,14 @@
         {
           "title": "Evolution in Real Time?",
           "link": "https://omnia.sas.upenn.edu/story/evolution-real-time-biologist-paul-schmidt",
+          "date": "2026-12-14",
+          "dek": "",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "2026 Year in Review",
+          "link": "https://omnia.sas.upenn.edu/story/2026-year-review-omnia-horizons",
           "date": "2026-12-14",
           "dek": "",
           "stream": "news",
@@ -2363,14 +2552,6 @@
           "dek": "",
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "From Communism to Capitalism",
-          "link": "https://omnia.sas.upenn.edu/story/communism-capitalism",
-          "date": "2026-11-18",
-          "dek": "",
-          "stream": "news",
-          "source": "html"
         }
       ],
       "lastError": "",
@@ -2380,6 +2561,12 @@
             {
               "title": "Evolution in Real Time?",
               "link": "https://omnia.sas.upenn.edu/story/evolution-real-time-biologist-paul-schmidt",
+              "date": "2026-12-14",
+              "dek": ""
+            },
+            {
+              "title": "2026 Year in Review",
+              "link": "https://omnia.sas.upenn.edu/story/2026-year-review-omnia-horizons",
               "date": "2026-12-14",
               "dek": ""
             },
@@ -2412,20 +2599,14 @@
               "link": "https://omnia.sas.upenn.edu/story/ai-tipping-point",
               "date": "2026-11-20",
               "dek": ""
-            },
-            {
-              "title": "From Communism to Capitalism",
-              "link": "https://omnia.sas.upenn.edu/story/communism-capitalism",
-              "date": "2026-11-18",
-              "dek": ""
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -2518,7 +2699,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -2568,17 +2749,42 @@
           "source": "html"
         }
       ],
-      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://ceas.sas.upenn.edu/news",
+      "lastError": "",
       "_cache": {
         "news": {
-          "items": [],
+          "items": [
+            {
+              "title": "On-Gaku: Our Sound Film Screening",
+              "link": "https://ceas.sas.upenn.edu/news/2026/12/02/gaku-our-sound-film-screening",
+              "date": "2026-12-02",
+              "dek": "December 2, 2026"
+            },
+            {
+              "title": "Associate Director David Dettman at Free Library Culinary Literacy Center",
+              "link": "https://ceas.sas.upenn.edu/news/2026/11/12/associate-director-david-dettman-free-library-culinary-literacy-center",
+              "date": "2026-11-12",
+              "dek": "November 12, 2026"
+            },
+            {
+              "title": "Ambassador Mark Knapper",
+              "link": "https://ceas.sas.upenn.edu/news/2026/10/09/ambassador-mark-knapper",
+              "date": "2026-10-09",
+              "dek": "October 9, 2026"
+            },
+            {
+              "title": "Guobin Yang, Benjamin Nathans",
+              "link": "https://ceas.sas.upenn.edu/news/2026/09/30/guobin-yang-benjamin-nathans",
+              "date": "2026-09-30",
+              "dek": "September 30, 2026"
+            }
+          ],
           "feedUrl": null,
-          "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "html",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-12T07:23:08.052516Z",
-      "lastSource": ""
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
+      "lastSource": "html"
     },
     {
       "id": "center-for-the-study-of-ethnicity-race-immigration",
@@ -2664,17 +2870,72 @@
           "source": "html"
         }
       ],
-      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://cseri.sas.upenn.edu/news",
+      "lastError": "",
       "_cache": {
         "news": {
-          "items": [],
+          "items": [
+            {
+              "title": "Andre Rosario on Nursing & Immigration Policies",
+              "link": "https://cseri.sas.upenn.edu/news/2024/01/26/andre-rosario-nursing-immigration-policies",
+              "date": "2024-01-26",
+              "dek": "January 26, 2024"
+            },
+            {
+              "title": "Broken School Buildings",
+              "link": "https://cseri.sas.upenn.edu/news/2023/05/12/broken-school-buildings",
+              "date": "2023-05-12",
+              "dek": "May 12, 2023"
+            },
+            {
+              "title": "Black Puerto Rican History",
+              "link": "https://cseri.sas.upenn.edu/news/2023/02/22/black-puerto-rican-history",
+              "date": "2023-02-22",
+              "dek": "February 22, 2023"
+            },
+            {
+              "title": "Sylvie Tuder named 2023 Dean's Scholar",
+              "link": "https://cseri.sas.upenn.edu/news/2023/02/22/sylvie-tuder-named-2023-deans-scholar",
+              "date": "2023-02-22",
+              "dek": "February 22, 2023"
+            },
+            {
+              "title": "The Storm of 1928 and the Tempest's Legacies",
+              "link": "https://cseri.sas.upenn.edu/news/2023/02/21/storm-1928-and-tempests-legacies",
+              "date": "2023-02-21",
+              "dek": "February 21, 2023"
+            },
+            {
+              "title": "The 'Thriftification' of Philadelphia",
+              "link": "https://cseri.sas.upenn.edu/news/2023/01/04/thriftification-philadelphia",
+              "date": "2023-01-04",
+              "dek": "January 4, 2023"
+            },
+            {
+              "title": "A Hub for Scholarship on Ethnicity, Race, and Immigration",
+              "link": "https://cseri.sas.upenn.edu/news/2022/09/30/hub-scholarship-ethnicity-race-and-immigration",
+              "date": "2022-09-30",
+              "dek": "September 30, 2022"
+            },
+            {
+              "title": "Book Published by Michael Jones-Correa",
+              "link": "https://cseri.sas.upenn.edu/news/2020/10/19/book-published-michael-jones-correa",
+              "date": "2020-10-19",
+              "dek": "October 19, 2020"
+            },
+            {
+              "title": "Five Takeaways from the DACA Ruling",
+              "link": "https://cseri.sas.upenn.edu/news/2020/06/18/five-takeaways-daca-ruling",
+              "date": "2020-06-18",
+              "dek": "June 18, 2020"
+            }
+          ],
           "feedUrl": null,
-          "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "html",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-13T05:47:29.030347Z",
-      "lastSource": ""
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
+      "lastSource": "html"
     },
     {
       "id": "center-for-creative-writing",
@@ -2835,10 +3096,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -3143,10 +3404,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -3247,7 +3508,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-10T05:23:38.238084Z",
@@ -3384,10 +3645,10 @@
           ],
           "feedUrl": "https://pennovation.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -3549,10 +3810,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://katz.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://katz.sas.upenn.edu/rss.xml"
     },
     {
@@ -3714,10 +3975,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -3731,6 +3992,14 @@
       "magazineUrl": null,
       "notes": "",
       "posts": [
+        {
+          "title": "Saraya I. Loussaint",
+          "link": "https://www.fels.upenn.edu/people-fels/students-alumni/saraya-i-loussaint",
+          "date": "2026-12-15",
+          "dek": "Saraya I. Loussaint lyonsj Tue, 12/15/2026 - 10:26 Master of Public Administration ’21 Education: Master of Public Administration, Fels Institute of Government, University of Pennsylvania '21 Master of Social Work, Penn Social Policy & Practice, University of Pennsylvania '20 Bac",
+          "stream": "news",
+          "source": "feed:https://www.fels.upenn.edu/rss.xml"
+        },
         {
           "title": "Admissions Event: Fels MPA Virtual Meet & Greet",
           "link": "https://www.fels.upenn.edu/news-events/admissions-event-fels-mpa-virtual-meet-greet-010727",
@@ -3802,20 +4071,18 @@
           "dek": "Rittenhouse Community Hub: Rentals Analysis and Plan Organization: Philadelphia Ethical Society skates@upenn.edu Tue, 10/27/2026 - 12:21 City: Philadelphia State: Pennsylvania Organization Overview: The Philadelphia Ethical Society (PES) is a community nonprofit located on Ritten",
           "stream": "news",
           "source": "feed:https://www.fels.upenn.edu/rss.xml"
-        },
-        {
-          "title": "Quantifying the social impact benefits of flood resilience infrastructure in Eastwick, Philadelphia",
-          "link": "https://www.fels.upenn.edu/partner-fels/project-listing/quantifying-social-impact-benefits-flood-resilience-infrastructure",
-          "date": "2026-10-26",
-          "dek": "Quantifying the social impact benefits of flood resilience infrastructure in Eastwick, Philadelphia Organization: City of Philadelphia Office of Sustainability skates@upenn.edu Mon, 10/26/2026 - 16:16 City: Philadelphia State: Pennsylvania Organization Overview: The Office of Sus",
-          "stream": "news",
-          "source": "feed:https://www.fels.upenn.edu/rss.xml"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Saraya I. Loussaint",
+              "link": "https://www.fels.upenn.edu/people-fels/students-alumni/saraya-i-loussaint",
+              "date": "2026-12-15",
+              "dek": "Saraya I. Loussaint lyonsj Tue, 12/15/2026 - 10:26 Master of Public Administration ’21 Education: Master of Public Administration, Fels Institute of Government, University of Pennsylvania '21 Master of Social Work, Penn Social Policy & Practice, University of Pennsylvania '20 Bac"
+            },
             {
               "title": "Admissions Event: Fels MPA Virtual Meet & Greet",
               "link": "https://www.fels.upenn.edu/news-events/admissions-event-fels-mpa-virtual-meet-greet-010727",
@@ -3869,20 +4136,14 @@
               "link": "https://www.fels.upenn.edu/partner-fels/project-listing/rittenhouse-community-hub-rentals-analysis-and-plan",
               "date": "2026-10-27",
               "dek": "Rittenhouse Community Hub: Rentals Analysis and Plan Organization: Philadelphia Ethical Society skates@upenn.edu Tue, 10/27/2026 - 12:21 City: Philadelphia State: Pennsylvania Organization Overview: The Philadelphia Ethical Society (PES) is a community nonprofit located on Ritten"
-            },
-            {
-              "title": "Quantifying the social impact benefits of flood resilience infrastructure in Eastwick, Philadelphia",
-              "link": "https://www.fels.upenn.edu/partner-fels/project-listing/quantifying-social-impact-benefits-flood-resilience-infrastructure",
-              "date": "2026-10-26",
-              "dek": "Quantifying the social impact benefits of flood resilience infrastructure in Eastwick, Philadelphia Organization: City of Philadelphia Office of Sustainability skates@upenn.edu Mon, 10/26/2026 - 16:16 City: Philadelphia State: Pennsylvania Organization Overview: The Office of Sus"
             }
           ],
           "feedUrl": null,
           "source": "feed:https://www.fels.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://www.fels.upenn.edu/rss.xml"
     },
     {
@@ -3977,78 +4238,17 @@
           "source": "feed:https://icaphila.org/feed/rss/"
         }
       ],
-      "lastError": "",
+      "lastError": "Latest check returned no articles; showing earlier results. Page looks blocked or empty (https://icaphila.org/press/)",
       "_cache": {
         "news": {
-          "items": [
-            {
-              "title": "Public Sphere / Microsphere: How to Occupy Structures?",
-              "link": "https://icaphila.org/events/public-sphere-microsphere-how-to-occupy-structures/",
-              "date": "2026-12-14",
-              "dek": "Institute of Contemporary Art, University of Pennsylvania (ICA) and the Tyler School of Art and Architecture’s Center for Art and Creative Exchange (CACE) partner to present “Public Sphere / Microsphere,” a conversation series exploring what potential resides in local, community-"
-            },
-            {
-              "title": "Solo Exhibitions of Allison Janae Hamilton and Oliver Husain Anchor ICA Philadelphia’s Spring 2027 Season",
-              "link": "https://icaphila.org/press_releases/solo-exhibitions-of-allison-janae-hamilton-and-oliver-husain-anchor-ica-philadelphias-spring-2027-season/",
-              "date": "2026-11-23",
-              "dek": "Featuring the Premiere of Hamilton’s New Film Holler and Husain’s First U.S. Solo Presentation, ICA’s Spring Season Explores Personal and Collective Memory Today, the Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) announces its spring 2027 seas"
-            },
-            {
-              "title": "Allison Janae Hamilton: A Slow Drag for the Conjure Women",
-              "link": "https://icaphila.org/exhibitions/allison-janae-hamilton-a-slow-drag-for-the-conjure-women/",
-              "date": "2026-11-20",
-              "dek": "Allison Janae Hamilton: A Slow Drag for the Conjure Women brings together works spanning film, sculpture, photography, and installation that reflect the artist’s longstanding engagement with the landscapes, histories, and cultural traditions of the rural American South. Through f"
-            },
-            {
-              "title": "Waste Scenes: Speculation, Labor, and Artistic Production",
-              "link": "https://icaphila.org/events/waste-scenes-speculation-labor-and-artistic-production/",
-              "date": "2026-11-20",
-              "dek": "This panel discussion brings together artists exploring new models for artistic production, and their ecological, social, and political implications. The conversation will consider the labor and material histories embedded in everyday objects and investigate new ways of engaging "
-            },
-            {
-              "title": "“Sites of Remembrance” Documentary History Project for Youth 2026",
-              "link": "https://icaphila.org/events/sites-of-remembrance-documentary-history-project-for-youth-2026/",
-              "date": "2026-11-20",
-              "dek": "Join Scribe Video Center and ICA for a screening celebrating the work of young filmmakers participating in the 2026 Documentary History Project for Youth, an annual digital media production workshop for local middle and high school students. Responding to this year’s theme, “Site"
-            },
-            {
-              "title": "Oliver Husain: Big Statue",
-              "link": "https://icaphila.org/exhibitions/oliver-husain-big-statue/",
-              "date": "2026-11-18",
-              "dek": "Oliver Husain: Big Statue marks the Toronto-based artist and filmmaker’s first U.S. solo exhibition, bringing together three major installations that examine how layered histories and built-space influence cultural memory. Husain’s multidisciplinary practice combines historical r"
-            },
-            {
-              "title": "ICA Philadelphia Chief Curator Hallie Ringle Named 2027 Center for Curatorial Leadership Fellow",
-              "link": "https://icaphila.org/press/ica-philadelphia-chief-curator-hallie-ringle-named-2027-center-for-curatorial-leadership-fellow/",
-              "date": "2026-11-18",
-              "dek": "The Institute of Contemporary Art at the University of Pennsylvania (ICA Philadelphia) is pleased to announce that Hallie Ringle, Daniel and Brett Sundheim Chief Curator, has been selected as a 2027 Fellow of the Center for Curatorial Leadership (CCL). Ringle is the first curator"
-            },
-            {
-              "title": "Sachs Lecture in Contemporary Art History | Shivani Shedde: “Militant Assemblies: Architecture and the Art of Afro-Asian Negotiation",
-              "link": "https://icaphila.org/events/sachs-lecture-in-contemporary-art-history-shivani-shedde-militant-assemblies-architecture-and-the-art-of-afro-asian-negotiation/",
-              "date": "2026-11-11",
-              "dek": "In conjunction with the exhibition The Condition of Being Near, architectural historian Shivani Shedde will examine a lesser explored aspect of Afro-Asian studies: meetings, congregations, conferences, assemblies that brought African, Asian, and South American activists together "
-            },
-            {
-              "title": "Performance | Wilmer Wilson IV: Skirl (III)",
-              "link": "https://icaphila.org/events/performance-wilmer-wilson-iv-skirl-iii/",
-              "date": "2026-11-02",
-              "dek": "In this performance, Wilmer Wilson IV inhabits sculptures in his exhibition at the ICA and even embeds himself within walls of the institution itself. Wilson will activate these concealed spaces drawing on an episode from his own life, when, over the course of several weeks, he c"
-            },
-            {
-              "title": "The New York Times: The Stars of This Philadelphia Exhibition? Squirrels.",
-              "link": "https://icaphila.org/press/new-york-times-the-stars-of-this-philadelphia-exhibition-squirrels/",
-              "date": "2026-10-30",
-              "dek": "After a squirrel invaded his home, Wilmer Wilson IV decided to research everything about the creature. The result is a solo show titled “SKIRL!” By Annabel Keenan Published October 30, 2026. On Valentine’s Day 2023, the artist Wilmer Wilson IV discovered an uninvited guest in his"
-            }
-          ],
+          "items": [],
           "feedUrl": "https://icaphila.org/feed/",
-          "source": "feed:https://icaphila.org/feed/rss/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "source": "",
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-15T11:50:18.793201Z",
-      "lastSource": "feed:https://icaphila.org/feed/rss/"
+      "lastSource": ""
     },
     {
       "id": "the-lauder-institute",
@@ -4209,10 +4409,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://lauder.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://lauder.wharton.upenn.edu/feed/"
     },
     {
@@ -4305,7 +4505,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-11T06:21:24.407871Z",
@@ -4470,10 +4670,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://fisher.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://fisher.wharton.upenn.edu/feed/"
     },
     {
@@ -4621,10 +4821,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pores.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://pores.upenn.edu/rss.xml"
     },
     {
@@ -4805,7 +5005,7 @@
           "items": [],
           "feedUrl": "https://snfpaideia.upenn.edu/feed/",
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -5110,10 +5310,10 @@
           ],
           "feedUrl": "https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
           "source": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt"
     },
     {
@@ -5275,10 +5475,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pricelab.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://pricelab.sas.upenn.edu/rss.xml"
     },
     {
@@ -5440,10 +5640,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -5706,10 +5906,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -5890,7 +6090,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-12T07:23:08.052516Z",
@@ -6055,10 +6255,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://penniur.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://penniur.upenn.edu/rss.xml"
     },
     {
@@ -6074,8 +6274,8 @@
       "posts": [
         {
           "title": "PennGreen’s 2026 Pre-Orientation: Community and Common Purpose",
-          "link": "https://www.sustainability.upenn.edu/news/penngreens-2026-pre-orientation-community-and-common-purpose-0",
-          "date": "2026-12-08",
+          "link": "https://www.sustainability.upenn.edu/index.php/news/penngreens-2026-pre-orientation-community-and-common-purpose-0",
+          "date": "2026-12-16",
           "dek": "Two new students and a PennGreen leader reflect on the connections and sustainability opportunities they found through the pre-orientation program.",
           "undated": true,
           "stream": "news",
@@ -6083,17 +6283,26 @@
         },
         {
           "title": "Weitzman Hall Earns LEED Platinum Certification",
-          "link": "https://www.sustainability.upenn.edu/news/weitzman-hall-earns-leed-platinum-certification",
-          "date": "2026-12-08",
+          "link": "https://www.sustainability.upenn.edu/index.php/news/weitzman-hall-earns-leed-platinum-certification",
+          "date": "2026-12-16",
           "dek": "The achievement reflects Penn's commitment to sustainability through historic preservation, resource efficiency, and innovative design. Image credit: Target Building.",
           "undated": true,
           "stream": "news",
           "source": "html"
         },
         {
+          "title": "Red Day Readiness: Planning Ahead for Campuswide Impact",
+          "link": "https://www.sustainability.upenn.edu/index.php/news/red-day-readiness-planning-ahead-campuswide-impact",
+          "date": "2026-12-16",
+          "dek": "During Earth Week 2026, Penn experts led an educational workshop on the importance of reducing electrical demand on the hottest days of the year. Image credit: Penn University Communications.",
+          "undated": true,
+          "stream": "news",
+          "source": "html"
+        },
+        {
           "title": "Earth Week 2026: Turning Knowledge into Environmental Action",
-          "link": "https://www.sustainability.upenn.edu/news/earth-week-2026-turning-knowledge-environmental-action",
-          "date": "2026-12-08",
+          "link": "https://www.sustainability.upenn.edu/index.php/news/earth-week-2026-turning-knowledge-environmental-action",
+          "date": "2026-12-16",
           "dek": "Organized by Penn Sustainability and partners across the University, this year’s Earth Week celebration asked participants to “Inspire Informed Action.”",
           "undated": true,
           "stream": "news",
@@ -6101,8 +6310,8 @@
         },
         {
           "title": "Arbor Day 2026: Strategies Supporting Penn’s Urban Forest",
-          "link": "https://www.sustainability.upenn.edu/news/arbor-day-2026-strategies-supporting-penns-urban-forest",
-          "date": "2026-12-08",
+          "link": "https://www.sustainability.upenn.edu/index.php/news/arbor-day-2026-strategies-supporting-penns-urban-forest",
+          "date": "2026-12-16",
           "dek": "Penn's award-winning tree care requires strategic planning, decades-long maintenance, and a focus on renewal and balance within an urban landscape.",
           "undated": true,
           "stream": "news",
@@ -6125,15 +6334,6 @@
           "undated": true,
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "Red Day Readiness: Planning Ahead for Campuswide Impact",
-          "link": "https://www.sustainability.upenn.edu/news/red-day-readiness-planning-ahead-campuswide-impact",
-          "date": "2026-12-04",
-          "dek": "During Earth Week 2026, Penn experts led an educational workshop on the importance of reducing electrical demand on the hottest days of the year. Image credit: Penn University Communications.",
-          "undated": true,
-          "stream": "news",
-          "source": "html"
         }
       ],
       "lastError": "",
@@ -6143,59 +6343,59 @@
             {
               "title": "Climate & Sustainability Action Plan 4.0 FY26 Progress Report Released",
               "link": "https://www.sustainability.upenn.edu/news/climate-sustainability-action-plan-40-fy26-progress-report-released",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "The University of Pennsylvania released the Climate & Sustainability Action Plan (CSAP4.0) FY26 Progress Report, including news that it achieved a 52% reduction in the main campus's net emissions since FY09, a major milestone for the University.",
               "undated": true
             },
             {
               "title": "PennGreen’s 2026 Pre-Orientation: Community and Common Purpose",
-              "link": "https://www.sustainability.upenn.edu/news/penngreens-2026-pre-orientation-community-and-common-purpose-0",
-              "date": "2026-12-15",
+              "link": "https://www.sustainability.upenn.edu/index.php/news/penngreens-2026-pre-orientation-community-and-common-purpose-0",
+              "date": "2026-12-16",
               "dek": "Two new students and a PennGreen leader reflect on the connections and sustainability opportunities they found through the pre-orientation program.",
               "undated": true
             },
             {
               "title": "Weitzman Hall Earns LEED Platinum Certification",
-              "link": "https://www.sustainability.upenn.edu/news/weitzman-hall-earns-leed-platinum-certification",
-              "date": "2026-12-15",
+              "link": "https://www.sustainability.upenn.edu/index.php/news/weitzman-hall-earns-leed-platinum-certification",
+              "date": "2026-12-16",
               "dek": "The achievement reflects Penn's commitment to sustainability through historic preservation, resource efficiency, and innovative design. Image credit: Target Building.",
               "undated": true
             },
             {
               "title": "Red Day Readiness: Planning Ahead for Campuswide Impact",
-              "link": "https://www.sustainability.upenn.edu/news/red-day-readiness-planning-ahead-campuswide-impact",
-              "date": "2026-12-15",
+              "link": "https://www.sustainability.upenn.edu/index.php/news/red-day-readiness-planning-ahead-campuswide-impact",
+              "date": "2026-12-16",
               "dek": "During Earth Week 2026, Penn experts led an educational workshop on the importance of reducing electrical demand on the hottest days of the year. Image credit: Penn University Communications.",
               "undated": true
             },
             {
               "title": "Earth Week 2026: Turning Knowledge into Environmental Action",
-              "link": "https://www.sustainability.upenn.edu/news/earth-week-2026-turning-knowledge-environmental-action",
-              "date": "2026-12-15",
+              "link": "https://www.sustainability.upenn.edu/index.php/news/earth-week-2026-turning-knowledge-environmental-action",
+              "date": "2026-12-16",
               "dek": "Organized by Penn Sustainability and partners across the University, this year’s Earth Week celebration asked participants to “Inspire Informed Action.”",
               "undated": true
             },
             {
               "title": "Arbor Day 2026: Strategies Supporting Penn’s Urban Forest",
-              "link": "https://www.sustainability.upenn.edu/news/arbor-day-2026-strategies-supporting-penns-urban-forest",
-              "date": "2026-12-15",
+              "link": "https://www.sustainability.upenn.edu/index.php/news/arbor-day-2026-strategies-supporting-penns-urban-forest",
+              "date": "2026-12-16",
               "dek": "Penn's award-winning tree care requires strategic planning, decades-long maintenance, and a focus on renewal and balance within an urban landscape.",
               "undated": true
             },
             {
               "title": "Major Renovation of Historic College Hall Results in LEED Gold Certification",
               "link": "https://www.sustainability.upenn.edu/news/major-renovation-historic-college-hall-results-leed-gold-certification",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "College Hall’s renovation and restoration blend historic preservation with modern sustainability, earning LEED Gold and multiple design and craftsmanship awards.",
               "undated": true
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -6376,7 +6576,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-14T05:27:51.793394Z",
@@ -6541,10 +6741,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://writing.upenn.edu/?feed=rss2",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://writing.upenn.edu/?feed=rss2"
     },
     {
@@ -6629,59 +6829,59 @@
             {
               "title": "Six Questions to Ask about COP 31",
               "link": "https://www.justsecurity.org/165836/six-questions-cop-31/",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "Reflections from COP31",
               "link": "https://perryworldhouse.upenn.edu/news-and-insight/reflections-from-cop31/",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "November 23 Playbook: Shapiro Cautions About Chinese Influence",
               "link": "https://politicspa.com/november-23-playbook-shapiro-cautions-about-chinese-influence/155013/",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "Shapiro calls for U.S. foreign policy overhaul at Penn panel",
               "link": "https://www.thedp.com/article/2026/11/penn-shapiro-nato-international-relations-trump-ai",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "Shapiro lays out a vision for foreign policy, raising talk of a presidential bid",
               "link": "https://www.pennlive.com/politics/2026/11/shapiro-lays-out-a-vision-for-foreign-policy-raising-talk-of-a-presidential-bid.html",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "Josh Shapiro on foreign policy, Democratic wins and his 2028 ambitions",
               "link": "https://www.pbs.org/newshour/show/josh-shapiro-on-foreign-policy-democratic-wins-and-his-2028-ambitions",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             },
             {
               "title": "Josh Shapiro called Trump 'profoundly and pathetically weak' after his embrace of Putin and Xi",
               "link": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-foreign-policy-china-20261120.html#loaded",
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "dek": "",
               "undated": true
             }
           ],
           "feedUrl": "https://perryworldhouse.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -6843,10 +7043,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://platthouse.universitylife.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://platthouse.universitylife.upenn.edu/feed/"
     },
     {
@@ -7027,7 +7227,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -7192,10 +7392,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss"
     },
     {
@@ -7288,7 +7488,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -7453,10 +7653,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -7479,14 +7679,6 @@
           "source": "html"
         },
         {
-          "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
-          "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
-          "date": "2026-11-13",
-          "dek": "November 13, 2026",
-          "stream": "news",
-          "source": "html"
-        },
-        {
           "title": "Kim Bowes: Goodwin Award of Merit",
           "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
           "date": "2026-11-13",
@@ -7495,10 +7687,10 @@
           "source": "html"
         },
         {
-          "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
-          "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
-          "date": "2026-10-29",
-          "dek": "October 29, 2026",
+          "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
+          "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
+          "date": "2026-11-13",
+          "dek": "November 13, 2026",
           "stream": "news",
           "source": "html"
         },
@@ -7513,6 +7705,14 @@
         {
           "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
           "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
+          "date": "2026-10-29",
+          "dek": "October 29, 2026",
+          "stream": "news",
+          "source": "html"
+        },
+        {
+          "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
+          "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
           "date": "2026-10-29",
           "dek": "October 29, 2026",
           "stream": "news",
@@ -7562,22 +7762,16 @@
               "dek": "December 2, 2026"
             },
             {
-              "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
-              "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
-              "date": "2026-11-13",
-              "dek": "November 13, 2026"
-            },
-            {
               "title": "Kim Bowes: Goodwin Award of Merit",
               "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
               "date": "2026-11-13",
               "dek": "November 13, 2026"
             },
             {
-              "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
-              "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
-              "date": "2026-10-29",
-              "dek": "October 29, 2026"
+              "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
+              "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
+              "date": "2026-11-13",
+              "dek": "November 13, 2026"
             },
             {
               "title": "Jeremy McInerney Publishes New Book, \"The Oxford History of the Classical Greek World: Volume I: The Environment and Resources\"",
@@ -7588,6 +7782,12 @@
             {
               "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
               "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
+              "date": "2026-10-29",
+              "dek": "October 29, 2026"
+            },
+            {
+              "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
+              "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
               "date": "2026-10-29",
               "dek": "October 29, 2026"
             },
@@ -7618,10 +7818,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -7714,7 +7914,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-14T05:27:51.793394Z",
@@ -7731,6 +7931,22 @@
       "magazineUrl": null,
       "notes": "Added from owner source list, November 3, 2026.",
       "posts": [
+        {
+          "title": "Alums Celebrated at 91st Annual Award Gala",
+          "link": "https://pan-school.sas.upenn.edu/news/alums-celebrated-91st-annual-award-gala",
+          "date": "2026-12-11",
+          "dek": "Alums Celebrated at 91st Annual Award Gala mwberger@upenn.edu Fri, 12/11/2026 - 11:33 Each year the Alumni Award of Merit Gala honors “outstanding alumni achievement and dedication to the University and Penn community.” For 2026—the 91st annual celebration—five alums with ties to",
+          "stream": "news",
+          "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
+        },
+        {
+          "title": "Fifteen New Penn AI Fellows Announced",
+          "link": "https://pan-school.sas.upenn.edu/news/fifteen-new-penn-ai-fellows-announced",
+          "date": "2026-12-03",
+          "dek": "Fifteen New Penn AI Fellows Announced mwberger@upenn.edu Thu, 12/03/2026 - 10:21 Dec 15, 2026 The Data Driven Discovery Initiative (DDDI) and Penn AI have announced the new cohort of Penn AI fellows, 15 postdocs and final-year PhD students considered “emerging leaders whose resea",
+          "stream": "news",
+          "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
+        },
         {
           "title": "Donna Huryn Receives ACS Pittsburgh Women Chemists Committee Award for Excellence in the Chemical Sciences",
           "link": "https://pan-school.sas.upenn.edu/news/donna-huryn-receives-acs-pittsburgh-women-chemists-committee-award-excellence-chemical",
@@ -7786,36 +8002,24 @@
           "dek": "Frederick R. Dickinson Named Lauder Professor of International Relations coleba@upenn.edu Tue, 10/27/2026 - 13:39 Oct 26, 2026 Frederick R. Dickinson has been named Lauder Professor of International Relations. Prior to his appointment, he was Co-Director of the Lauder Institute o",
           "stream": "news",
           "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
-        },
-        {
-          "title": "Momentum Builds Around Penn’s Largest-Ever Investment in the Physical Sciences",
-          "link": "https://pan-school.sas.upenn.edu/news/momentum-builds-around-penns-largest-ever-investment-physical-sciences",
-          "date": "2026-10-26",
-          "dek": "Momentum Builds Around Penn’s Largest-Ever Investment in the Physical Sciences mwberger@upenn.edu Mon, 10/26/2026 - 12:39 Oct 27, 2026 A new chapter is unfolding for the physical sciences at Penn, with construction on Penn Discovery Commons set to commence in spring 2028. Slated ",
-          "stream": "news",
-          "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
-        },
-        {
-          "title": "The School of Arts & Sciences Launches the Dean’s Horizons Fund",
-          "link": "https://pan-school.sas.upenn.edu/news/school-arts-sciences-launches-deans-horizons-fund",
-          "date": "2026-10-15",
-          "dek": "The School of Arts & Sciences Launches the Dean’s Horizons Fund mwberger@upenn.edu Thu, 10/15/2026 - 10:49 Oct 15, 2026 In fields from Medieval literature and politics to artificial intelligence and climate research, the pursuit of knowledge requires the ability to ask questions ",
-          "stream": "news",
-          "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
-        },
-        {
-          "title": "Department of Energy Honors Chemistry’s Eric Schelter With EO Lawrence Award",
-          "link": "https://pan-school.sas.upenn.edu/news/department-energy-honors-chemistrys-eric-schelter-eo-lawrence-award",
-          "date": "2026-10-13",
-          "dek": "Department of Energy Honors Chemistry’s Eric Schelter With EO Lawrence Award mwberger@upenn.edu Tue, 10/13/2026 - 12:38 Oct 13, 2026 Eric Schelter, Hirschmann-Makineni Professor of Chemistry, has received a 2026 Ernest Orlando Lawrence Award from the U.S. Department of Energy for",
-          "stream": "news",
-          "source": "feed:https://pan-school.sas.upenn.edu/rss.xml"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Alums Celebrated at 91st Annual Award Gala",
+              "link": "https://pan-school.sas.upenn.edu/news/alums-celebrated-91st-annual-award-gala",
+              "date": "2026-12-11",
+              "dek": "Alums Celebrated at 91st Annual Award Gala mwberger@upenn.edu Fri, 12/11/2026 - 11:33 Each year the Alumni Award of Merit Gala honors “outstanding alumni achievement and dedication to the University and Penn community.” For 2026—the 91st annual celebration—five alums with ties to"
+            },
+            {
+              "title": "Fifteen New Penn AI Fellows Announced",
+              "link": "https://pan-school.sas.upenn.edu/news/fifteen-new-penn-ai-fellows-announced",
+              "date": "2026-12-03",
+              "dek": "Fifteen New Penn AI Fellows Announced mwberger@upenn.edu Thu, 12/03/2026 - 10:21 Dec 15, 2026 The Data Driven Discovery Initiative (DDDI) and Penn AI have announced the new cohort of Penn AI fellows, 15 postdocs and final-year PhD students considered “emerging leaders whose resea"
+            },
             {
               "title": "Donna Huryn Receives ACS Pittsburgh Women Chemists Committee Award for Excellence in the Chemical Sciences",
               "link": "https://pan-school.sas.upenn.edu/news/donna-huryn-receives-acs-pittsburgh-women-chemists-committee-award-excellence-chemical",
@@ -7857,32 +8061,14 @@
               "link": "https://pan-school.sas.upenn.edu/news/frederick-r-dickinson-named-lauder-professor-international-relations",
               "date": "2026-10-27",
               "dek": "Frederick R. Dickinson Named Lauder Professor of International Relations coleba@upenn.edu Tue, 10/27/2026 - 13:39 Oct 26, 2026 Frederick R. Dickinson has been named Lauder Professor of International Relations. Prior to his appointment, he was Co-Director of the Lauder Institute o"
-            },
-            {
-              "title": "Momentum Builds Around Penn’s Largest-Ever Investment in the Physical Sciences",
-              "link": "https://pan-school.sas.upenn.edu/news/momentum-builds-around-penns-largest-ever-investment-physical-sciences",
-              "date": "2026-10-26",
-              "dek": "Momentum Builds Around Penn’s Largest-Ever Investment in the Physical Sciences mwberger@upenn.edu Mon, 10/26/2026 - 12:39 Oct 27, 2026 A new chapter is unfolding for the physical sciences at Penn, with construction on Penn Discovery Commons set to commence in spring 2028. Slated "
-            },
-            {
-              "title": "The School of Arts & Sciences Launches the Dean’s Horizons Fund",
-              "link": "https://pan-school.sas.upenn.edu/news/school-arts-sciences-launches-deans-horizons-fund",
-              "date": "2026-10-15",
-              "dek": "The School of Arts & Sciences Launches the Dean’s Horizons Fund mwberger@upenn.edu Thu, 10/15/2026 - 10:49 Oct 15, 2026 In fields from Medieval literature and politics to artificial intelligence and climate research, the pursuit of knowledge requires the ability to ask questions "
-            },
-            {
-              "title": "Department of Energy Honors Chemistry’s Eric Schelter With EO Lawrence Award",
-              "link": "https://pan-school.sas.upenn.edu/news/department-energy-honors-chemistrys-eric-schelter-eo-lawrence-award",
-              "date": "2026-10-13",
-              "dek": "Department of Energy Honors Chemistry’s Eric Schelter With EO Lawrence Award mwberger@upenn.edu Tue, 10/13/2026 - 12:38 Oct 13, 2026 Eric Schelter, Hirschmann-Makineni Professor of Chemistry, has received a 2026 Ernest Orlando Lawrence Award from the U.S. Department of Energy for"
             }
           ],
           "feedUrl": null,
           "source": "feed:https://pan-school.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://pan-school.sas.upenn.edu/rss.xml"
     },
     {
@@ -8044,10 +8230,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://chibe.upenn.edu/feed/",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "feed:https://chibe.upenn.edu/feed/"
     },
     {
@@ -8209,10 +8395,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -8374,10 +8560,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -8539,10 +8725,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -8704,10 +8890,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -8869,10 +9055,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -9034,10 +9220,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -9138,7 +9324,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
       "lastSyncAt": "2026-12-13T05:47:29.030347Z",
@@ -9155,6 +9341,14 @@
       "magazineUrl": null,
       "notes": "Research and policy updates with published dates.",
       "posts": [
+        {
+          "title": "Food Is Medicine is Taking Off in the U.S. — What Comes Next?",
+          "link": "https://ldi.upenn.edu/our-work/research-updates/food-is-medicine-is-taking-off-in-the-u-s-what-comes-next/",
+          "date": "2026-12-15",
+          "dek": "Blog Post",
+          "stream": "news",
+          "source": "html"
+        },
         {
           "title": "Utah’s Pilot Prescribing Program is a Giant Leap For AI in Medicine",
           "link": "https://ldi.upenn.edu/our-work/research-updates/utahs-pilot-prescribing-program-is-a-giant-leap-for-ai-in-medicine/",
@@ -9242,20 +9436,18 @@
           "dek": "News",
           "stream": "news",
           "source": "html"
-        },
-        {
-          "title": "U.S. Loss of Measles Elimination Status Raises Risk of Other Diseases",
-          "link": "https://ldi.upenn.edu/our-work/research-updates/u-s-loss-of-measles-elimination-status-raises-risk-of-other-diseases/",
-          "date": "2026-11-19",
-          "dek": "In Their Own Words",
-          "stream": "news",
-          "source": "html"
         }
       ],
       "lastError": "",
       "_cache": {
         "news": {
           "items": [
+            {
+              "title": "Food Is Medicine is Taking Off in the U.S. — What Comes Next?",
+              "link": "https://ldi.upenn.edu/our-work/research-updates/food-is-medicine-is-taking-off-in-the-u-s-what-comes-next/",
+              "date": "2026-12-15",
+              "dek": "Blog Post"
+            },
             {
               "title": "Utah’s Pilot Prescribing Program is a Giant Leap For AI in Medicine",
               "link": "https://ldi.upenn.edu/our-work/research-updates/utahs-pilot-prescribing-program-is-a-giant-leap-for-ai-in-medicine/",
@@ -9321,20 +9513,14 @@
               "link": "https://ldi.upenn.edu/our-work/research-updates/shifting-the-burden-of-tough-decisions-to-patients-through-shared-decision-making/",
               "date": "2026-11-30",
               "dek": "News"
-            },
-            {
-              "title": "U.S. Loss of Measles Elimination Status Raises Risk of Other Diseases",
-              "link": "https://ldi.upenn.edu/our-work/research-updates/u-s-loss-of-measles-elimination-status-raises-risk-of-other-diseases/",
-              "date": "2026-11-19",
-              "dek": "In Their Own Words"
             }
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -9496,10 +9682,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     },
     {
@@ -9689,23 +9875,21 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-15T11:50:18.793201Z"
+          "fetchedAt": "2026-12-16T06:18:59.144801Z"
         }
       },
-      "lastSyncAt": "2026-12-15T11:50:18.793201Z",
+      "lastSyncAt": "2026-12-16T06:18:59.144801Z",
       "lastSource": "html"
     }
   ],
-  "lastRefreshAt": "2026-12-15T11:50:18.793201Z",
+  "lastRefreshAt": "2026-12-16T06:18:59.144801Z",
   "refreshErrors": [
     "Annenberg: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.asc.upenn.edu/news-events/news",
-    "Vet: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.vet.upenn.edu/all-news/?filter[article_type][]=penn-vet-news",
+    "GSE: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.gse.upenn.edu/news-and-events/news",
     "Weitzman: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.design.upenn.edu/news",
-    "APPC: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.annenbergpublicpolicycenter.org/appc-general-news/; HTTP 403 from https://www.annenbergpublicpolicycenter.org/tag/press-releases/",
     "Andrea Mitchell Center: Latest check returned no articles; showing earlier results. HTTP 403 from https://amc.sas.upenn.edu/news",
-    "Center for East Asian Studies: Latest check returned no articles; showing earlier results. HTTP 403 from https://ceas.sas.upenn.edu/news",
-    "Center for Ethnicity, Race & Immigration: Latest check returned no articles; showing earlier results. HTTP 403 from https://cseri.sas.upenn.edu/news",
     "The Water Center: Latest check returned no articles; showing earlier results. HTTP 403 from https://watercenter.sas.upenn.edu/news",
+    "Institute of Contemporary Art: Latest check returned no articles; showing earlier results. Page looks blocked or empty (https://icaphila.org/press/)",
     "Vagelos Institute for Energy Science: Latest check returned no articles; showing earlier results. HTTP 403 from https://viest.upenn.edu/news",
     "SNF Paideia Program: Latest check returned no articles; showing earlier results. HTTP 403 from https://snfpaideia.upenn.edu/media-center/",
     "Penn Global: Latest check returned no articles; showing earlier results. HTTP 403 from https://global.upenn.edu/penn-global-news/",
@@ -9719,8 +9903,8 @@
   "schemaVersion": 3,
   "collection": {
     "sourceVersion": "0e27b4712465f618a4960a076f089a097c597d4578de4065ffbcbbb8d6320cbb",
-    "runId": "49532240947",
-    "commit": "0d7246bbeabd83036332ce1024c13e8365110cea",
-    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/49532240947"
+    "runId": "49732839550",
+    "commit": "ba4e60490131ced88e45c135fbb58ae5cc446249",
+    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/49732839550"
   }
 }
