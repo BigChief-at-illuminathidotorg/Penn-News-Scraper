@@ -164,10 +164,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -329,10 +329,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.dental.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://www.dental.upenn.edu/feed/"
     },
     {
@@ -507,138 +507,17 @@
           "source": "html"
         }
       ],
-      "lastError": "",
+      "lastError": "Latest check returned no articles; showing earlier results. HTTP 403 from https://www.gse.upenn.edu/news-and-events/news",
       "_cache": {
         "news": {
-          "items": [
-            {
-              "title": "Penn GSE Students Explore the Potential and Limitations of AI Tutors",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-students-explore-potential-and-limitations-ai-tutors",
-              "date": "2026-12-22",
-              "dek": "December 22, 2026"
-            },
-            {
-              "title": "In the Classroom: \"Philosophical Aspects of Education Policy\"",
-              "link": "https://www.gse.upenn.edu/news/classroom-philosophical-aspects-education-policy",
-              "date": "2026-12-21",
-              "dek": "December 21, 2026"
-            },
-            {
-              "title": "Our Top Stories of 2026",
-              "link": "https://www.gse.upenn.edu/news/our-top-stories-2026",
-              "date": "2026-12-18",
-              "dek": "December 18, 2026"
-            },
-            {
-              "title": "Penn GSE Alums Bring History to Life Through Civic Argument Writing",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-alums-bring-history-life-through-civic-argument-writing",
-              "date": "2026-12-17",
-              "dek": "December 17, 2026"
-            },
-            {
-              "title": "In the Classroom: “Design of Learning Environments”",
-              "link": "https://www.gse.upenn.edu/news/classroom-design-learning-environments",
-              "date": "2026-12-16",
-              "dek": "December 16, 2026"
-            },
-            {
-              "title": "From Dissertation to Workplace: Scaling Scholar–Practitioner Research into Workplace Tools",
-              "link": "https://www.gse.upenn.edu/news/dissertation-workplace-scaling-scholar-practitioner-research-workplace-tools",
-              "date": "2026-12-16",
-              "dek": "December 16, 2026"
-            },
-            {
-              "title": "Addressing Digital Disparities Through AI in Education",
-              "link": "https://www.gse.upenn.edu/news/addressing-digital-disparities-through-ai-education",
-              "date": "2026-12-15",
-              "dek": "December 15, 2026"
-            },
-            {
-              "title": "In the Classroom: “Education in American Culture”",
-              "link": "https://www.gse.upenn.edu/news/classroom-education-american-culture",
-              "date": "2026-12-15",
-              "dek": "December 15, 2026"
-            },
-            {
-              "title": "Penn GSE Opens Accelerated Pathway to M.S.Ed. in Artificial Intelligence and Learning Analytics",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-opens-accelerated-pathway-msed-artificial-intelligence-and-learning-analytics",
-              "date": "2026-12-14",
-              "dek": "December 14, 2026"
-            },
-            {
-              "title": "Fate of the Protect College Sports Act far from certain as House nears vote",
-              "link": "https://www.gse.upenn.edu/news/fate-protect-college-sports-act-far-certain-house-nears-vote",
-              "date": "2026-12-14",
-              "dek": "December 14, 2026"
-            },
-            {
-              "title": "Incorporating Sports into Your Lesson Plan",
-              "link": "https://www.gse.upenn.edu/news/incorporating-sports-your-lesson-plan",
-              "date": "2026-12-11",
-              "dek": "December 11, 2026"
-            },
-            {
-              "title": "Richard Ingersoll, Ericka Weathers Selected as Penn Commonwealth-Engaged Scholars",
-              "link": "https://www.gse.upenn.edu/news/richard-ingersoll-ericka-weathers-selected-penn-commonwealth-engaged-scholars",
-              "date": "2026-12-10",
-              "dek": "December 10, 2026"
-            },
-            {
-              "title": "William L. Atkins Leads Executive Doctorate in Higher Education Management Program",
-              "link": "https://www.gse.upenn.edu/news/william-l-atkins-leads-executive-doctorate-higher-education-management-program",
-              "date": "2026-12-09",
-              "dek": "December 09, 2026"
-            },
-            {
-              "title": "Penn GSE’s McGraw Center Partners with EduCon to Bring Leading Education Voices into Conversation",
-              "link": "https://www.gse.upenn.edu/news/penn-gses-mcgraw-center-partners-educon-bring-leading-education-voices-conversation",
-              "date": "2026-12-08",
-              "dek": "December 08, 2026"
-            },
-            {
-              "title": "In the Classroom: “Leadership of Educational Institutions”",
-              "link": "https://www.gse.upenn.edu/news/classroom-leadership-educational-institutions",
-              "date": "2026-12-07",
-              "dek": "December 07, 2026"
-            },
-            {
-              "title": "Penn GSE and City of Philadelphia Launch Early Childhood Policy Fellowship",
-              "link": "https://www.gse.upenn.edu/news/penn-gse-and-city-philadelphia-launch-early-childhood-policy-fellowship",
-              "date": "2026-12-03",
-              "dek": "December 03, 2026"
-            },
-            {
-              "title": "In the Classroom: “Doctoral Proseminar in Educational Research”",
-              "link": "https://www.gse.upenn.edu/news/classroom-doctoral-proseminar-educational-research",
-              "date": "2026-12-01",
-              "dek": "December 01, 2026"
-            },
-            {
-              "title": "In the Classroom: “American Education Reform: History, Policy, Practice”",
-              "link": "https://www.gse.upenn.edu/news/classroom-american-education-reform-history-policy-practice",
-              "date": "2026-11-24",
-              "dek": "November 24, 2026"
-            },
-            {
-              "title": "Preparing Tomorrow’s Educators: Penn GSE Alumni Leaders Share a Vision for the Future of Teaching",
-              "link": "https://www.gse.upenn.edu/news/preparing-tomorrows-educators-penn-gse-alumni-leaders-share-vision-future-teaching",
-              "date": "2026-11-23",
-              "dek": "November 23, 2026"
-            },
-            {
-              "title": "In the Classroom: “Artificial Intelligence, Learning Sciences, and Education Policy Worldwide”",
-              "link": "https://www.gse.upenn.edu/news/classroom-artificial-intelligence-learning-sciences-and-education-policy-worldwide",
-              "date": "2026-11-18",
-              "dek": "November 18, 2026"
-            }
-          ],
+          "items": [],
           "feedUrl": null,
-          "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "source": "",
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
       "lastSyncAt": "2026-12-24T19:22:51.000483Z",
-      "lastSource": "html"
+      "lastSource": ""
     },
     {
       "id": "law",
@@ -739,10 +618,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -904,10 +783,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -1041,10 +920,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -1206,10 +1085,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.engineering.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://www.engineering.upenn.edu/feed/"
     },
     {
@@ -1511,10 +1390,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -1788,10 +1667,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -2093,10 +1972,10 @@
           ],
           "feedUrl": "https://news.wharton.upenn.edu/feed/",
           "source": "feed:https://news.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://news.wharton.upenn.edu/feed/"
     },
     {
@@ -2230,10 +2109,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -2538,10 +2417,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -2703,10 +2582,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://knowledge.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://knowledge.wharton.upenn.edu/feed/"
     },
     {
@@ -2826,10 +2705,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -2977,10 +2856,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3058,10 +2937,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3209,10 +3088,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3374,10 +3253,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3682,10 +3561,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3847,10 +3726,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -3984,10 +3863,10 @@
           ],
           "feedUrl": "https://pennovation.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -4149,10 +4028,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://katz.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://katz.sas.upenn.edu/rss.xml"
     },
     {
@@ -4314,10 +4193,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -4479,10 +4358,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.fels.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://www.fels.upenn.edu/rss.xml"
     },
     {
@@ -4644,10 +4523,10 @@
           ],
           "feedUrl": "https://icaphila.org/feed/",
           "source": "feed:https://icaphila.org/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://icaphila.org/feed/"
     },
     {
@@ -4809,10 +4688,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://lauder.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://lauder.wharton.upenn.edu/feed/"
     },
     {
@@ -4960,10 +4839,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -5125,10 +5004,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://fisher.wharton.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://fisher.wharton.upenn.edu/feed/"
     },
     {
@@ -5276,10 +5155,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pores.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://pores.upenn.edu/rss.xml"
     },
     {
@@ -5581,10 +5460,10 @@
           ],
           "feedUrl": "https://snfpaideia.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -5886,10 +5765,10 @@
           ],
           "feedUrl": "https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
           "source": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://snfpaideia.upenn.edu/wp-json/wp/v2/posts?per_page=20&_fields=id,date,link,title,excerpt"
     },
     {
@@ -6051,10 +5930,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pricelab.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://pricelab.sas.upenn.edu/rss.xml"
     },
     {
@@ -6216,10 +6095,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -6468,10 +6347,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -6773,10 +6652,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -6938,10 +6817,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://penniur.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://penniur.upenn.edu/rss.xml"
     },
     {
@@ -7075,10 +6954,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -7380,10 +7259,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -7484,7 +7363,7 @@
           "items": [],
           "feedUrl": null,
           "source": "",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
       "lastSyncAt": "2026-12-23T20:19:03.235607Z",
@@ -7621,10 +7500,10 @@
           ],
           "feedUrl": "https://perryworldhouse.upenn.edu/feed/",
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -7786,10 +7665,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://platthouse.universitylife.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://platthouse.universitylife.upenn.edu/feed/"
     },
     {
@@ -8091,10 +7970,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://arthurrossgallery.org/category/press-releases/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://arthurrossgallery.org/category/press-releases/feed/"
     },
     {
@@ -8256,10 +8135,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://www.penn.museum/about/press-room/press-releases?format=feed&type=rss"
     },
     {
@@ -8407,10 +8286,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -8572,10 +8451,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -8598,6 +8477,14 @@
           "source": "html"
         },
         {
+          "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
+          "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
+          "date": "2026-11-13",
+          "dek": "November 13, 2026",
+          "stream": "news",
+          "source": "html"
+        },
+        {
           "title": "Kim Bowes: Goodwin Award of Merit",
           "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
           "date": "2026-11-13",
@@ -8606,10 +8493,10 @@
           "source": "html"
         },
         {
-          "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
-          "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
-          "date": "2026-11-13",
-          "dek": "November 13, 2026",
+          "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
+          "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
+          "date": "2026-10-29",
+          "dek": "October 29, 2026",
           "stream": "news",
           "source": "html"
         },
@@ -8624,14 +8511,6 @@
         {
           "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
           "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
-          "date": "2026-10-29",
-          "dek": "October 29, 2026",
-          "stream": "news",
-          "source": "html"
-        },
-        {
-          "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
-          "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
           "date": "2026-10-29",
           "dek": "October 29, 2026",
           "stream": "news",
@@ -8681,16 +8560,22 @@
               "dek": "December 2, 2026"
             },
             {
+              "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
+              "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
+              "date": "2026-11-13",
+              "dek": "November 13, 2026"
+            },
+            {
               "title": "Kim Bowes: Goodwin Award of Merit",
               "link": "https://www.classics.upenn.edu/news/2026/11/13/kim-bowes-goodwin-award-merit",
               "date": "2026-11-13",
               "dek": "November 13, 2026"
             },
             {
-              "title": "Recordings of the Call of Kinnaru Concert at Haverford College Now Available",
-              "link": "https://www.classics.upenn.edu/news/2026/11/13/recordings-call-kinnaru-concert-haverford-college-now-available",
-              "date": "2026-11-13",
-              "dek": "November 13, 2026"
+              "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
+              "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
+              "date": "2026-10-29",
+              "dek": "October 29, 2026"
             },
             {
               "title": "Jeremy McInerney Publishes New Book, \"The Oxford History of the Classical Greek World: Volume I: The Environment and Resources\"",
@@ -8701,12 +8586,6 @@
             {
               "title": "Thomas Tartaron Publishes New Book, \"The Future of Ethnoarchaeology\"",
               "link": "https://www.classics.upenn.edu/news/2026/10/29/thomas-tartaron-publishes-new-book-future-ethnoarchaeology",
-              "date": "2026-10-29",
-              "dek": "October 29, 2026"
-            },
-            {
-              "title": "Jeremy McInerney Publishes New Book, \"By Land and by Sea\"",
-              "link": "https://www.classics.upenn.edu/news/2026/10/29/jeremy-mcinerney-publishes-new-book-land-and-sea",
               "date": "2026-10-29",
               "dek": "October 29, 2026"
             },
@@ -8737,10 +8616,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -8888,10 +8767,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -9039,10 +8918,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://pan-school.sas.upenn.edu/rss.xml",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://pan-school.sas.upenn.edu/rss.xml"
     },
     {
@@ -9204,10 +9083,10 @@
           ],
           "feedUrl": null,
           "source": "feed:https://chibe.upenn.edu/feed/",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "feed:https://chibe.upenn.edu/feed/"
     },
     {
@@ -9369,10 +9248,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -9534,10 +9413,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -9699,10 +9578,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -9864,10 +9743,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10029,10 +9908,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10194,10 +10073,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10359,10 +10238,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10552,10 +10431,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10717,10 +10596,10 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     },
     {
@@ -10910,23 +10789,24 @@
           ],
           "feedUrl": null,
           "source": "html",
-          "fetchedAt": "2026-12-24T19:22:51.000483Z"
+          "fetchedAt": "2026-12-24T20:23:39.975775Z"
         }
       },
-      "lastSyncAt": "2026-12-24T19:22:51.000483Z",
+      "lastSyncAt": "2026-12-24T20:23:39.975775Z",
       "lastSource": "html"
     }
   ],
-  "lastRefreshAt": "2026-12-24T19:22:51.000483Z",
+  "lastRefreshAt": "2026-12-24T20:23:39.975775Z",
   "refreshErrors": [
+    "GSE: Latest check returned no articles; showing earlier results. HTTP 403 from https://www.gse.upenn.edu/news-and-events/news",
     "Kelly Writers House: Latest check returned no articles; showing earlier results. Could not load page: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://writing.upenn.edu/wh/abo"
   ],
   "showAddSite": false,
   "schemaVersion": 3,
   "collection": {
     "sourceVersion": "0e27b4712465f618a4960a076f089a097c597d4578de4065ffbcbbb8d6320cbb",
-    "runId": "51651600663",
-    "commit": "54e13e322f14b078b73b3f85f041dd0ae9c666c2",
-    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/51651600663"
+    "runId": "51660386678",
+    "commit": "9d05471dbece35f68d840d3bf6b7e7a5aaebfdd6",
+    "runUrl": "https://github.com/BigChief-at-illuminathidotorg/Penn-News-Scraper/actions/runs/51660386678"
   }
 }
